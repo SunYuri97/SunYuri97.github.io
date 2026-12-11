@@ -165,7 +165,7 @@ details.more-pubs b.me{color:oklch(0.42 0.12 40)}
 .legend{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-size:.82rem;color:var(--ink-2);margin:-4px 0 22px}
 .hl-grid{display:grid;grid-template-columns:1fr;gap:22px;margin-bottom:8px}
 .card-w.hl{grid-template-columns:1fr}
-.card-w.hl .thumb{min-height:0;aspect-ratio:2.3/1}
+.card-w.hl .thumb{min-height:0;aspect-ratio:2.8/1}
 .card-w.hl .body{padding:20px 24px 22px}
 .card-w.hl .img-row .mini{aspect-ratio:16/9}
 .tracks{list-style:none;display:flex;flex-direction:column;gap:8px}
@@ -235,6 +235,30 @@ details.more-news .news{margin-top:4px}
 .sig{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin:-8px 0 18px}
 .sig .sig-l{font-size:.8rem;color:var(--ink-2);margin-right:2px}
 
+/* v3: clinical network, next steps, compact competitions */
+.net{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+.net-i{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:.86rem;line-height:1.5}
+.net-i .city{font-size:.66rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--navy);background:oklch(0.94 0.015 255);border-radius:5px;padding:2px 7px;margin-top:2px;white-space:nowrap}
+.net-i b{font-weight:600;color:var(--ink)}
+.net-i p{font-size:.8rem;color:var(--ink-2);margin-top:2px}
+.agenda{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ag{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.ag .n{font-family:var(--serif);font-size:1.4rem;color:var(--accent-ink);line-height:1}
+.ag h3{font-size:1.02rem}
+.ag p{font-size:.85rem;color:var(--ink-2);line-height:1.62}
+.ag .base{margin-top:auto;font-size:.76rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:8px;line-height:1.5}
+.ag .base b{color:var(--ink);font-weight:600}
+.clist{display:flex;flex-direction:column;gap:10px}
+.citem{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;align-items:start}
+.cthumb{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--paper-2);cursor:zoom-in}
+.cthumb img{width:100%;height:100%;object-fit:cover;object-position:top}
+.citem .cbody{display:flex;flex-direction:column;gap:4px}
+.citem h3{font-size:.96rem}
+.citem p{font-size:.84rem;color:var(--ink-2);line-height:1.6}
+.rt-grid.kaggle .venue-line{gap:6px}
+details.more-certs{margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+details.more-certs summary{cursor:pointer;font-size:.9rem;color:var(--navy);font-weight:600;margin-bottom:12px}
+
 /* footer */
 footer{border-top:1px solid var(--line);margin-top:8px}
 .foot-in{max-width:1160px;margin:0 auto;padding:26px 24px 40px;font-size:.82rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:8px 24px}
@@ -261,7 +285,8 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
   .card-w{grid-template-columns:1fr}
   .card-w .thumb{min-height:200px}
   .news li{grid-template-columns:72px 1fr}
-  .pillars,.rt-grid,.status{grid-template-columns:1fr}
+  .pillars,.rt-grid,.status,.net,.agenda{grid-template-columns:1fr}
+  .citem{grid-template-columns:96px minmax(0,1fr);gap:12px}
   .feature .shots{grid-template-columns:1fr}
   .flow{flex-direction:column}
   .flow .node{margin-right:0;margin-bottom:18px}
@@ -288,6 +313,7 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
       <a href="#about" data-en="About" data-zh="关于">About</a>
       <a href="#research" data-en="Research" data-zh="研究">Research</a>
       <a href="#systems" data-en="Systems" data-zh="系统与工程">Systems</a>
+      <a href="#agenda" data-en="Next" data-zh="下一步">Next</a>
       <a href="#competitions" data-en="Competitions" data-zh="竞赛">Competitions</a>
       <a href="#grants" data-en="Leadership" data-zh="项目与带队">Leadership</a>
       <a href="#publications" data-en="Publications" data-zh="论文">Publications</a>
@@ -337,6 +363,7 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
           <ul>
             <li data-en="First author in npj Digital Medicine (IF 18.1), Epilepsia, ESWA and IEEE JBHI; co-author at ICML 2026" data-zh="npj Digital Medicine（IF 18.1）、Epilepsia、ESWA、IEEE JBHI 第一作者；ICML 2026 合作作者">First author in npj Digital Medicine (IF 18.1), Epilepsia, ESWA and IEEE JBHI; co-author at ICML 2026</li>
             <li data-en="PI of an NSFC project: patient-specific digital-twin brains built from sEEG, to simulate interventions before surgery" data-zh="主持国自然项目：基于 sEEG 构建患者个体化数字孪生脑，在术前模拟干预">PI of an NSFC project: patient-specific digital-twin brains built from sEEG, to simulate interventions before surgery</li>
+            <li data-en="Clinical network of five hospitals in Tianjin and Guangzhou, two neurology and three neurosurgery departments" data-zh="天津、广州两地 5 家合作医院：神经内科 2 家、神经外科 3 家">Clinical network of five hospitals in Tianjin and Guangzhou, two neurology and three neurosurgery departments</li>
             <li data-en="Reviewer for ICLR 2027 and four journals in the field" data-zh="ICLR 2027 及本领域 4 家期刊审稿人">Reviewer for ICLR 2027 and four journals in the field</li>
           </ul>
           <a class="p-more" href="#research" data-en="Research →" data-zh="查看研究 →">Research →</a>
@@ -467,7 +494,15 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
         </article>
       </div>
 
-      <h3 class="sub-h"><span class="bar"></span><span data-en="Clinical Recordings I Collect (Ongoing)" data-zh="自主采集的临床数据（在研）">Clinical Recordings I Collect (Ongoing)</span></h3>
+      <h3 class="sub-h"><span class="bar"></span><span data-en="Clinical Network &amp; Recordings (Ongoing)" data-zh="临床合作网络与自主采集（在研）">Clinical Network &amp; Recordings (Ongoing)</span></h3>
+      <p class="sub-note" data-en="Five hospitals in Tianjin and Guangzhou where I collect data, from ethics applications to recording alongside the clinics." data-zh="我在天津、广州两地 5 家医院开展数据采集，从伦理申请到跟诊采集都亲自推进。">Five hospitals in Tianjin and Guangzhou where I collect data, from ethics applications to recording alongside the clinics.</p>
+      <div class="net">
+        <div class="net-i" data-en="<span class='city'>Tianjin</span><div><b>Tianjin Huanhu Hospital</b> · Neurosurgery<p>SEEG cohort for patient-specific digital-twin modeling (NSFC project).</p></div>" data-zh="<span class='city'>天津</span><div><b>天津市环湖医院</b> · 神经外科<p>SEEG 队列，用于患者个体化数字孪生脑建模（国自然项目）。</p></div>"><span class='city'>Tianjin</span><div><b>Tianjin Huanhu Hospital</b> · Neurosurgery<p>SEEG cohort for patient-specific digital-twin modeling (NSFC project).</p></div></div>
+        <div class="net-i" data-en="<span class='city'>Guangzhou</span><div><b>Guangzhou Women and Children’s Medical Center</b> · Neurosurgery<p>Pediatric epilepsy SEEG: EEG, imaging and clinical records, collected since November 2026.</p></div>" data-zh="<span class='city'>广州</span><div><b>广州市妇女儿童医疗中心</b> · 神经外科<p>儿童癫痫 SEEG：脑电、影像与病历，2026 年 11 月起采集。</p></div>"><span class='city'>Guangzhou</span><div><b>Guangzhou Women and Children’s Medical Center</b> · Neurosurgery<p>Pediatric epilepsy SEEG: EEG, imaging and clinical records, collected since November 2026.</p></div></div>
+        <div class="net-i" data-en="<span class='city'>Guangzhou</span><div><b>Guangdong 999 Brain Hospital</b> · Neurosurgery<p>SEEG paradigm study approved by the ethics committee; new patients for independent external validation.</p></div>" data-zh="<span class='city'>广州</span><div><b>广东三九脑科医院</b> · 神经外科<p>SEEG 范式研究已获伦理批准，新患者数据用于独立外部验证。</p></div>"><span class='city'>Guangzhou</span><div><b>Guangdong 999 Brain Hospital</b> · Neurosurgery<p>SEEG paradigm study approved by the ethics committee; new patients for independent external validation.</p></div></div>
+        <div class="net-i" data-en="<span class='city'>Guangzhou</span><div><b>Guangdong Provincial People’s Hospital</b> · Neurology<p>Multimodal migraine EEG cohort, 40+ subjects enrolled since October 2026.</p></div>" data-zh="<span class='city'>广州</span><div><b>广东省人民医院</b> · 神经内科<p>偏头痛多模态脑电队列，2026 年 10 月起已入组 40 余例。</p></div>"><span class='city'>Guangzhou</span><div><b>Guangdong Provincial People’s Hospital</b> · Neurology<p>Multimodal migraine EEG cohort, 40+ subjects enrolled since October 2026.</p></div></div>
+        <div class="net-i" data-en="<span class='city'>Guangzhou</span><div><b>First Affiliated Hospital of Jinan University</b> · Neurology<p>Epilepsy EEG; joint study on interictal epileptiform discharges (Epilepsia, 2025).</p></div>" data-zh="<span class='city'>广州</span><div><b>暨南大学附属第一医院</b> · 神经内科<p>癫痫脑电；联合完成发作间期痫样放电研究（Epilepsia，2025）。</p></div>"><span class='city'>Guangzhou</span><div><b>First Affiliated Hospital of Jinan University</b> · Neurology<p>Epilepsy EEG; joint study on interictal epileptiform discharges (Epilepsia, 2025).</p></div></div>
+      </div>
       <div class="cards-wide">
         <article class="card-w">
           <div class="thumb"><img src="assets/img/seeg-scene-ai.jpg" alt="Illustration of sEEG paradigm acquisition (AI-generated)" loading="lazy"></div>
@@ -496,7 +531,7 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
             <p data-en="A self-built multi-paradigm EEG study of migraine — resting state, VEP habituation, multi-frequency SSVEP, photic driving, and auditory oddball/ASSR — targeting a 200–300 subject cohort, with more than 40 enrolled as of November 2026." data-zh="自建面向偏头痛的多范式脑电研究——静息态、VEP 习惯化、多频 SSVEP、闪光驱动、听觉 oddball/ASSR——目标队列 200–300 例，截至 2026 年 11 月已采集 40 余例。">A self-built multi-paradigm EEG study of migraine — resting state, VEP habituation, multi-frequency SSVEP, photic driving, and auditory oddball/ASSR — targeting a 200–300 subject cohort, with more than 40 enrolled as of November 2026.</p>
             <div class="facts">
               <span class="fact" data-en="Target N = 200–300 (40+ enrolled)" data-zh="目标 200–300 例（已采 40 余例）">Target N = 200–300 (40+ enrolled)</span>
-              <span class="fact" data-en="Shengong-Diting wireless EEG (soft comb electrodes)" data-zh="神工谛听无线脑电（软梳状电极）">Shengong-Diting wireless EEG (soft comb electrodes)</span>
+              <span class="fact" data-en="Wireless EEG (soft comb electrodes)" data-zh="无线脑电（软梳状电极）">Wireless EEG (soft comb electrodes)</span>
               <span class="fact" data-en="Eye-tracking synchronized" data-zh="眼动同步采集">Eye-tracking synchronized</span>
               <span class="fact" data-en="Visual + auditory stimulation" data-zh="视觉 + 听觉刺激">Visual + auditory stimulation</span>
             </div>
@@ -568,7 +603,7 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
               </ul>
             </div>
           </div>
-          <p class="meta" data-en="<b>My role:</b> project lead. I set the requirements and the architecture, made the key calls (the board, a local LLM, the target patients), and verified each layer; the implementation used an AI coding-agent workflow." data-zh="<b>本人角色：</b>项目负责人。确定需求与架构，做出关键决策（开发板选型、大模型本地部署、目标患者），并逐层验收；实现环节借助 AI 编程代理完成。"><b>My role:</b> project lead. I set the requirements and the architecture, made the key calls (the board, a local LLM, the target patients), and verified each layer; the implementation used an AI coding-agent workflow.</p>
+          <p class="meta" data-en="<b>My role:</b> project lead. I set the requirements and the architecture, made the key calls (the board, a local LLM, the target patients), and verified each layer." data-zh="<b>本人角色：</b>项目负责人。确定需求与架构，做出关键决策（开发板选型、大模型本地部署、目标患者），并逐层验收。"><b>My role:</b> project lead. I set the requirements and the architecture, made the key calls (the board, a local LLM, the target patients), and verified each layer.</p>
           <span class="ai-tag" data-en="Screenshots of the demo interface. Per-word scores come from the demo replay, not from a formal evaluation. The decoder runs on the CPU until the FPGA build is finished." data-zh="演示界面截图。逐词分数来自演示回放，不是正式评估结果；FPGA 部署完成前，解码暂在 CPU 上运行。">Screenshots of the demo interface. Per-word scores come from the demo replay, not from a formal evaluation. The decoder runs on the CPU until the FPGA build is finished.</span>
         </div>
       </article>
@@ -601,6 +636,30 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
             <p class="meta" data-en="Registration No. 2024SR0958353 · All rights, original acquisition" data-zh="登记号 2024SR0958353 · 原始取得，全部权利">Registration No. 2024SR0958353 · All rights, original acquisition</p>
           </div>
         </article>
+      </div>
+    </section>
+
+    <section id="agenda">
+      <div class="sec-head"><h2 data-en="Next Steps" data-zh="下一步研究">Next Steps</h2><span class="zh" data-en="Research directions for the coming years" data-zh="未来几年的研究方向">Research directions for the coming years</span></div>
+      <div class="agenda">
+        <div class="ag">
+          <span class="n">01</span>
+          <h3 data-en="Test the surgery before the surgery" data-zh="先在电脑里做一遍手术">Test the surgery before the surgery</h3>
+          <p data-en="Patient-specific digital-twin brains built from SEEG and MRI, used to simulate interventions such as SEEG-guided ablation and checked against post-operative recordings, moving from retrospective validation to prospective comparison with clinical decisions." data-zh="用 SEEG 与 MRI 构建患者个体化数字孪生脑，模拟 SEEG 引导下的毁损等干预，并用术后真实脑电检验预测；从回顾性验证走向与临床决策的前瞻性对照。">Patient-specific digital-twin brains built from SEEG and MRI, used to simulate interventions such as SEEG-guided ablation and checked against post-operative recordings, moving from retrospective validation to prospective comparison with clinical decisions.</p>
+          <span class="base" data-en="<b>Builds on:</b> NSFC project (PI); SEEG cohorts at partner hospitals" data-zh="<b>基础：</b>主持的国自然项目；合作医院的 SEEG 队列"><b>Builds on:</b> NSFC project (PI); SEEG cohorts at partner hospitals</span>
+        </div>
+        <div class="ag">
+          <span class="n">02</span>
+          <h3 data-en="Evaluation that holds across hospitals and devices" data-zh="跨医院、跨设备都站得住的评测">Evaluation that holds across hospitals and devices</h3>
+          <p data-en="Multicenter cohorts on a shared data standard, and evaluation protocols that test what competitions taught me to watch for: new patients, new devices, real-time operation and data leakage." data-zh="建设统一数据规范的多中心队列，制定评测协议，专门检验竞赛中最容易出问题的环节：新患者、新设备、实时运行与数据泄漏。">Multicenter cohorts on a shared data standard, and evaluation protocols that test what competitions taught me to watch for: new patients, new devices, real-time operation and data leakage.</p>
+          <span class="base" data-en="<b>Builds on:</b> five partner hospitals; 10 first prizes or higher in blind tests" data-zh="<b>基础：</b>5 家合作医院；盲测竞赛一等奖及以上 10 项"><b>Builds on:</b> five partner hospitals; 10 first prizes or higher in blind tests</span>
+        </div>
+        <div class="ag">
+          <span class="n">03</span>
+          <h3 data-en="From decoder to closed loop" data-zh="从解码器走向闭环">From decoder to closed loop</h3>
+          <p data-en="Decoders deployed on edge hardware such as FPGAs, then hardware-in-the-loop testing on replayed clinical recordings, as steps toward closed-loop monitoring and neuromodulation." data-zh="把解码器部署到 FPGA 等边缘硬件，再用临床记录回放做硬件在环测试，逐步走向闭环监测与神经调控。">Decoders deployed on edge hardware such as FPGAs, then hardware-in-the-loop testing on replayed clinical recordings, as steps toward closed-loop monitoring and neuromodulation.</p>
+          <span class="base" data-en="<b>Builds on:</b> edge speech-BCI prototype; real-time decoders" data-zh="<b>基础：</b>边缘端言语脑机接口原型；实时解码算法"><b>Builds on:</b> edge speech-BCI prototype; real-time decoders</span>
+        </div>
       </div>
     </section>
 
@@ -657,34 +716,34 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
 
       <h3 class="sub-h"><span class="bar"></span><span data-en="World Robot Contest · BCI Controlled Robot Contest, 2022–2026" data-zh="世界机器人大赛 · BCI 脑控机器人大赛（2022—2026）">World Robot Contest · BCI Controlled Robot Contest, 2022–2026</span></h3>
       <p class="sub-note" data-en="Six awards over five editions, one grand prize and five first prizes. All six certificates list me first of five team members." data-zh="五届共获 6 项奖：特等奖 1 项、一等奖 5 项。6 张证书均由本人在 5 名队员中列第一位。">Six awards over five editions, one grand prize and five first prizes. All six certificates list me first of five team members.</p>
-      <div class="comp">
-        <article class="card">
-          <div class="thumb"><img src="assets/img/competition-ecog-2025.jpg" alt="ECoG limb-motion decoding task" loading="lazy"></div>
-          <div class="body">
+      <div class="clist">
+        <article class="citem">
+          <div class="thumb cthumb"><img src="assets/img/competition-ecog-2025.jpg" alt="ECoG limb-motion decoding task" loading="lazy"></div>
+          <div class="cbody">
             <div class="venue-line"><span class="venue" data-en="WRC-BCI 2025 · Grand Prize (Champion)" data-zh="WRC-BCI 2025 · 特等奖（冠军）">WRC-BCI 2025 · Grand Prize (Champion)</span><span class="role-b" data-en="Team leader · 1st of 5" data-zh="队长 · 第一队员（5 人）">Team leader · 1st of 5</span></div>
             <h3 data-en="Limb-Motion Identification from ECoG Signals" data-zh="基于皮层脑电（ECoG）信号的肢体运动辨识">Limb-Motion Identification from ECoG Signals</h3>
             <p data-en="Decoding 8 joint angles of a pig’s right limbs from 32-channel semi-invasive ECoG over the left motor cortex, synchronized with motion capture. Grand Prize (national champion) in 2025. In 2024, First Prize in the predecessor event on limb-movement intention from a minimally invasive BCI." data-zh="利用猪左侧运动皮层 32 通道半侵入式 ECoG 信号解码右侧肢体 8 个关节角度，与动作捕捉系统同步。2025 年获特等奖（全国冠军）；2024 年获前身赛项“基于微创脑机接口的肢体运动意图辨识”一等奖。">Decoding 8 joint angles of a pig’s right limbs from 32-channel semi-invasive ECoG over the left motor cortex, synchronized with motion capture. Grand Prize (national champion) in 2025. In 2024, First Prize in the predecessor event on limb-movement intention from a minimally invasive BCI.</p>
           </div>
         </article>
-        <article class="card">
-          <div class="thumb"><img src="assets/img/cert-bci-2026-first.jpg" alt="WRC-BCI 2026 First Prize certificate" loading="lazy"></div>
-          <div class="body">
+        <article class="citem">
+          <div class="thumb cthumb"><img src="assets/img/cert-bci-2026-first.jpg" alt="WRC-BCI 2026 First Prize certificate" loading="lazy"></div>
+          <div class="cbody">
             <div class="venue-line"><span class="venue" data-en="WRC-BCI 2026 · First Prize, Grand Final" data-zh="WRC-BCI 2026 · 总决赛一等奖">WRC-BCI 2026 · First Prize, Grand Final</span><span class="role-b" data-en="Team leader · 1st of 5" data-zh="队长 · 第一队员（5 人）">Team leader · 1st of 5</span></div>
             <h3 data-en="Upper-Limb Motor-Imagery Classification Cued by Sensory-Motor Electrical Stimulation" data-zh="基于感觉肌肉电刺激提示的上肢运动想象分类技术与系统">Upper-Limb Motor-Imagery Classification Cued by Sensory-Motor Electrical Stimulation</h3>
             <p data-en="Grand Final of the 4th China BCI Competition (World Robot Contest 2026): classifying upper-limb motor imagery cued by sensory-motor electrical stimulation and building the full decoding system. Team TJU_Baseline." data-zh="第四届中国脑机接口大赛暨世界机器人大赛总决赛：以感觉肌肉电刺激作为提示，完成上肢运动想象的分类识别与系统实现。队伍 TJU_Baseline。">Grand Final of the 4th China BCI Competition (World Robot Contest 2026): classifying upper-limb motor imagery cued by sensory-motor electrical stimulation and building the full decoding system. Team TJU_Baseline.</p>
           </div>
         </article>
-        <article class="card">
-          <div class="thumb"><img src="assets/img/competition-metaverse-2025.jpg" alt="Metaverse EEG generation task" loading="lazy"></div>
-          <div class="body">
+        <article class="citem">
+          <div class="thumb cthumb"><img src="assets/img/competition-metaverse-2025.jpg" alt="Metaverse EEG generation task" loading="lazy"></div>
+          <div class="cbody">
             <div class="venue-line"><span class="venue" data-en="WRC-BCI 2025 &amp; 2024 · First Prize ×2" data-zh="WRC-BCI 2025、2024 · 一等奖 ×2">WRC-BCI 2025 &amp; 2024 · First Prize ×2</span><span class="role-b" data-en="Team leader · 1st of 5" data-zh="队长 · 第一队员（5 人）">Team leader · 1st of 5</span></div>
             <h3 data-en="Metaverse-Oriented Off-Body EEG Generation and Detection" data-zh="面向元宇宙的脑电信号离体生成和检测">Metaverse-Oriented Off-Body EEG Generation and Detection</h3>
             <p data-en="A security system that tells authentic resting-state EEG from forgeries and identifies the subject, while generating simulated EEG online to attack the organizer’s system in real time. First Prize in both 2024 and 2025." data-zh="设计可判别静息态脑电真伪并识别对应被试的安全系统，同时在线生成模拟数据，对赛方系统实施实时攻击测试。2024、2025 年连续两届获一等奖。">A security system that tells authentic resting-state EEG from forgeries and identifies the subject, while generating simulated EEG online to attack the organizer’s system in real time. First Prize in both 2024 and 2025.</p>
           </div>
         </article>
-        <article class="card">
-          <div class="thumb"><img src="assets/img/competition-affective-2022.jpg" alt="Emotional BCI task" loading="lazy"></div>
-          <div class="body">
+        <article class="citem">
+          <div class="thumb cthumb"><img src="assets/img/competition-affective-2022.jpg" alt="Emotional BCI task" loading="lazy"></div>
+          <div class="cbody">
             <div class="venue-line"><span class="venue" data-en="WRC-BCI 2022 · First Prize (Champion)" data-zh="WRC-BCI 2022 · 一等奖（冠军）">WRC-BCI 2022 · First Prize (Champion)</span><span class="role-b" data-en="Team leader · 1st of 5" data-zh="队长 · 第一队员（5 人）">Team leader · 1st of 5</span></div>
             <h3 data-en="Emotional Brain-Computer Interface" data-zh="情绪脑机接口">Emotional Brain-Computer Interface</h3>
             <p data-en="Cross-subject real-time emotion recognition from EEG: trained on 80 labelled subjects and evaluated live on unseen subjects. National champion (First Prize), 2022, “Tencent Cloud Cup” technical event." data-zh="基于 80 名已知情绪状态被试的脑电数据训练跨被试情绪识别模型，并在新被试上实时评测。2022 年“腾讯云杯”技术赛情绪脑机赛题全国冠军（一等奖）。">Cross-subject real-time emotion recognition from EEG: trained on 80 labelled subjects and evaluated live on unseen subjects. National champion (First Prize), 2022, “Tencent Cloud Cup” technical event.</p>
@@ -693,34 +752,26 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
       </div>
 
       <h3 class="sub-h"><span class="bar"></span><span data-en="Kaggle · Three Silver Medals" data-zh="Kaggle · 银牌 3 枚">Kaggle · Three Silver Medals</span></h3>
-      <div class="comp three">
-        <article class="card">
-          <div class="thumb"><img src="assets/img/competition-hbac-2024.jpg" alt="Kaggle HMS competition" loading="lazy"></div>
-          <div class="body">
-            <div class="venue-line"><span class="venue">Kaggle 2024 · Silver</span><span class="role-b solo" data-en="Solo" data-zh="单人参赛">Solo</span></div>
-            <h3>HMS — Harmful Brain Activity Classification</h3>
-            <p data-en="Detecting and classifying seizures and other harmful brain activity in EEG from critically ill patients. 42nd of 2,767 teams from 113 countries (top 1.5%). I kept developing this solution afterwards into VIPEEGNet, published in npj Digital Medicine." data-zh="从重症患者脑电中检测并分类癫痫发作及其他有害脑活动。在来自 113 个国家的 2,767 支队伍中排名第 42（前 1.5%）。赛后继续打磨该方案，形成 VIPEEGNet 并发表于 npj Digital Medicine。">Detecting and classifying seizures and other harmful brain activity in EEG from critically ill patients. 42nd of 2,767 teams from 113 countries (top 1.5%). I kept developing this solution afterwards into VIPEEGNet, published in npj Digital Medicine.</p>
-          </div>
-        </article>
-        <article class="card">
-          <div class="thumb"><img src="assets/img/competition-pfgp-2023.jpg" alt="Kaggle Parkinson's FOG competition" loading="lazy"></div>
-          <div class="body">
-            <div class="venue-line"><span class="venue">Kaggle 2023 · Silver</span><span class="role-b solo" data-en="Solo" data-zh="单人参赛">Solo</span></div>
-            <h3>Parkinson’s Freezing of Gait Prediction</h3>
-            <p data-en="Detecting freezing-of-gait episodes from a wearable 3D lower-back sensor. 51st of 1,361 teams from 83 countries (top 4%)." data-zh="利用腰部可穿戴三轴传感器数据检测帕金森病冻结步态。在来自 83 个国家的 1,361 支队伍中排名第 51（前 4%）。">Detecting freezing-of-gait episodes from a wearable 3D lower-back sensor. 51st of 1,361 teams from 83 countries (top 4%).</p>
-          </div>
-        </article>
-        <article class="card">
-          <div class="thumb"><img src="assets/img/competition-ump-2022.jpg" alt="Kaggle Ubiquant competition" loading="lazy"></div>
-          <div class="body">
-            <div class="venue-line"><span class="venue">Kaggle 2022 · Silver</span><span class="role-b solo" data-en="Solo" data-zh="单人参赛">Solo</span></div>
-            <h3>Ubiquant Market Prediction</h3>
-            <p data-en="Forecasting investment return rates from historical data. 23rd of 2,893 teams from 101 countries (top 1%)." data-zh="基于历史数据预测投资回报率。在来自 101 个国家的 2,893 支队伍中排名第 23（前 1%）。">Forecasting investment return rates from historical data. 23rd of 2,893 teams from 101 countries (top 1%).</p>
-          </div>
-        </article>
+      <div class="rt-grid kaggle">
+        <div class="rt">
+          <div class="venue-line"><span class="venue">Kaggle 2024 · Silver</span><span class="role-b solo" data-en="Solo" data-zh="单人参赛">Solo</span></div>
+          <h4>HMS — Harmful Brain Activity Classification</h4>
+          <p data-en="Detecting and classifying seizures and other harmful brain activity in EEG from critically ill patients. 42nd of 2,767 teams from 113 countries (top 1.5%). I kept developing this solution afterwards into VIPEEGNet, published in npj Digital Medicine." data-zh="从重症患者脑电中检测并分类癫痫发作及其他有害脑活动。在来自 113 个国家的 2,767 支队伍中排名第 42（前 1.5%）。赛后继续打磨该方案，形成 VIPEEGNet 并发表于 npj Digital Medicine。">Detecting and classifying seizures and other harmful brain activity in EEG from critically ill patients. 42nd of 2,767 teams from 113 countries (top 1.5%). I kept developing this solution afterwards into VIPEEGNet, published in npj Digital Medicine.</p>
+        </div>
+        <div class="rt">
+          <div class="venue-line"><span class="venue">Kaggle 2023 · Silver</span><span class="role-b solo" data-en="Solo" data-zh="单人参赛">Solo</span></div>
+          <h4>Parkinson’s Freezing of Gait Prediction</h4>
+          <p data-en="Detecting freezing-of-gait episodes from a wearable 3D lower-back sensor. 51st of 1,361 teams from 83 countries (top 4%)." data-zh="利用腰部可穿戴三轴传感器数据检测帕金森病冻结步态。在来自 83 个国家的 1,361 支队伍中排名第 51（前 4%）。">Detecting freezing-of-gait episodes from a wearable 3D lower-back sensor. 51st of 1,361 teams from 83 countries (top 4%).</p>
+        </div>
+        <div class="rt">
+          <div class="venue-line"><span class="venue">Kaggle 2022 · Silver</span><span class="role-b solo" data-en="Solo" data-zh="单人参赛">Solo</span></div>
+          <h4>Ubiquant Market Prediction</h4>
+          <p data-en="Forecasting investment return rates from historical data. 23rd of 2,893 teams from 101 countries (top 1%)." data-zh="基于历史数据预测投资回报率。在来自 101 个国家的 2,893 支队伍中排名第 23（前 1%）。">Forecasting investment return rates from historical data. 23rd of 2,893 teams from 101 countries (top 1%).</p>
+        </div>
       </div>
 
-      <h3 class="sub-h"><span class="bar"></span><span data-en="Award Certificates" data-zh="获奖证书">Award Certificates</span></h3>
+      <details class="more-certs">
+        <summary data-en="Award certificates (8)" data-zh="获奖证书（8 张）">Award certificates (8)</summary>
       <div class="cert-grid">
         <figure class="cert"><div class="imgwrap"><img src="assets/img/cert-pujiang-ecog.jpg" alt="Lince competition epidural ECoG track first-place certificate" loading="lazy"></div><figcaption data-en="<b>Lince 2026 · Shanghai</b>1st place, epidural ECoG (solo)" data-zh="<b>临策 2026 · 上海</b>硬膜外脑电运动解码第一名（单人）"><b>Lince 2026 · Shanghai</b>1st place, epidural ECoG (solo)</figcaption></figure>
         <figure class="cert"><div class="imgwrap"><img src="assets/img/cert-pujiang-seeg.jpg" alt="SEEG Chinese single-character decoding challenge first-prize certificate" loading="lazy"></div><figcaption data-en="<b>BCI DevLink 2026 · Shanghai</b>First Prize, SEEG decoding" data-zh="<b>BCI DevLink 2026 · 上海</b>SEEG 中文单字解码一等奖"><b>BCI DevLink 2026 · Shanghai</b>First Prize, SEEG decoding</figcaption></figure>
@@ -731,6 +782,7 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
         <figure class="cert"><div class="imgwrap"><img src="assets/img/cert-bci-2024-limb.jpg" alt="WRC-BCI 2024 First Prize certificate, limb-movement intention track" loading="lazy"></div><figcaption data-en="<b>WRC-BCI 2024</b>First Prize, limb-movement intention" data-zh="<b>WRC-BCI 2024</b>一等奖（微创脑机接口肢体运动意图辨识）"><b>WRC-BCI 2024</b>First Prize, limb-movement intention</figcaption></figure>
         <figure class="cert"><div class="imgwrap"><img src="assets/img/cert-bci-2022-first.jpg" alt="WRC-BCI 2022 First Prize certificate" loading="lazy"></div><figcaption data-en="<b>WRC-BCI 2022</b>First Prize (National Champion)" data-zh="<b>WRC-BCI 2022</b>一等奖（全国冠军）"><b>WRC-BCI 2022</b>First Prize (National Champion)</figcaption></figure>
       </div>
+      </details>
     </section>
 
     <section id="grants">
@@ -821,7 +873,7 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
     <section id="education">
       <div class="sec-head"><h2 data-en="Education" data-zh="教育经历">Education</h2><span class="zh" data-en="Tianjin University throughout" data-zh="天津大学贯通培养">Tianjin University throughout</span></div>
       <ul class="news">
-        <li><time>2023.09 —</time><span data-en="<b>Ph.D. candidate (Engineering), Biomedical Engineering</b> — School of Precision Instruments and Opto-Electronics Engineering &amp; Medical School, Tianjin University." data-zh="<b>生物医学工程 工学博士在读</b>——天津大学精密仪器与光电子工程学院 · 医学院。"><b>Ph.D. candidate (Engineering), Biomedical Engineering</b> — School of Precision Instruments and Opto-Electronics Engineering &amp; Medical School, Tianjin University.</span></li>
+        <li><time>2023.09 — 2027.12</time><span data-en="<b>Ph.D. candidate (Engineering), Biomedical Engineering</b> (expected graduation: December 2027) — School of Precision Instruments and Opto-Electronics Engineering &amp; Medical School, Tianjin University." data-zh="<b>生物医学工程 工学博士在读</b>（预计 2027 年 12 月毕业）——天津大学精密仪器与光电子工程学院 · 医学院。"><b>Ph.D. candidate (Engineering), Biomedical Engineering</b> (expected graduation: December 2027) — School of Precision Instruments and Opto-Electronics Engineering &amp; Medical School, Tianjin University.</span></li>
         <li><time>2020.09 — 2023.06</time><span data-en="<b>M.Med., Biomedical Engineering</b> — Institute of Medical Engineering and Translational Medicine, Tianjin University." data-zh="<b>生物医学工程 医学硕士</b>——天津大学医学工程与转化医学研究院。"><b>M.Med., Biomedical Engineering</b> — Institute of Medical Engineering and Translational Medicine, Tianjin University.</span></li>
         <li><time>2016.09 — 2020.06</time><span data-en="<b>B.Eng., Biomedical Engineering</b> — School of Precision Instruments and Opto-Electronics Engineering, Tianjin University." data-zh="<b>生物医学工程 工学学士</b>——天津大学精密仪器与光电子工程学院。"><b>B.Eng., Biomedical Engineering</b> — School of Precision Instruments and Opto-Electronics Engineering, Tianjin University.</span></li>
       </ul>
