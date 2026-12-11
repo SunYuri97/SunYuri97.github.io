@@ -51,7 +51,7 @@
     document.body.style.overflow = "";
   }
 
-  document.querySelectorAll(".thumb img, .mini img, .cert img").forEach(function (img) {
+  document.querySelectorAll(".thumb img, .mini img, .cert img, .shot img").forEach(function (img) {
     img.addEventListener("click", function () { open(img); });
   });
   closeBtn.addEventListener("click", close);

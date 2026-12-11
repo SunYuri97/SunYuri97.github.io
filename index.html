@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yulin Sun 孙宇林 — Academic Homepage</title>
-<meta name="description" content="Yulin Sun (孙宇林), Ph.D. candidate in Biomedical Engineering at Tianjin University. Brain-computer interfaces, epilepsy, sEEG, digital twin brain, deep learning. NSFC PI; first author in npj Digital Medicine, Epilepsia, ESWA, IEEE JBHI; 10 first prizes or higher in BCI competitions.">
-<meta property="og:title" content="Yulin Sun 孙宇林 — Academic Homepage">
-<meta property="og:description" content="Ph.D. candidate, Tianjin University · brain-computer interfaces and epilepsy EEG">
+<title>Yulin Sun 孙宇林 — Neural Decoding, Epilepsy AI &amp; BCI Systems</title>
+<meta name="description" content="Yulin Sun (孙宇林), Ph.D. candidate in Biomedical Engineering at Tianjin University. Neural decoding from scalp EEG to sEEG and single-neuron spikes; epilepsy AI; edge BCI systems. NSFC PI; first author in npj Digital Medicine, Epilepsia, ESWA, IEEE JBHI; 10 first prizes or higher in BCI competitions, all solo or as team leader.">
+<meta property="og:title" content="Yulin Sun 孙宇林 — Neural Decoding, Epilepsy AI &amp; BCI Systems">
+<meta property="og:description" content="From brain signals to working systems: epilepsy AI, neural decoding and edge BCI · Tianjin University">
 <meta property="og:image" content="https://sunyuri97.github.io/assets/img/syl.jpg">
 <link rel="icon" type="image/png" href="assets/img/favicon-32x32.png">
 <style>
@@ -176,6 +176,65 @@ details.more-pubs b.me{color:oklch(0.42 0.12 40)}
 .tracks b{color:var(--ink);font-weight:600}
 .tracks .more{font-size:.8rem}
 
+/* positioning: sidebar focus, thesis, pillars */
+.sidebar .focus{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+.sidebar .focus span{font-size:.74rem;font-weight:600;color:var(--navy);background:oklch(0.94 0.015 255);border-radius:999px;padding:2px 10px}
+.thesis{font-family:var(--serif);font-size:1.34rem;line-height:1.45;color:var(--navy);max-width:50ch;margin-bottom:14px;text-wrap:balance}
+html[lang="zh-CN"] .thesis{max-width:none;text-wrap:pretty}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.pillar{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px 12px;display:flex;flex-direction:column;gap:6px}
+.pillar .p-k{display:flex;align-items:center;gap:8px;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.pillar .p-k::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--accent)}
+.pillar.alg .p-k::before{background:var(--navy)}
+.pillar.sys .p-k::before{background:oklch(0.5 0.09 160)}
+.pillar h3{font-size:1rem;color:var(--ink)}
+.pillar ul{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:2px}
+.pillar li{font-size:.82rem;color:var(--ink-2);line-height:1.55;padding-left:12px;position:relative}
+.pillar li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--line);box-shadow:inset 0 0 0 5px oklch(0.8 0.02 255)}
+.pillar .p-more{margin-top:auto;padding-top:6px;font-size:.8rem;font-weight:600}
+details.more-news summary{cursor:pointer;font-size:.86rem;color:var(--navy);font-weight:600;padding:10px 0 2px}
+details.more-news .news{margin-top:4px}
+.sec-lede{max-width:72ch;margin:-6px 0 4px;color:var(--ink)}
+.card-w.slim{grid-template-columns:1fr}
+
+/* systems */
+.feature{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.feature .shots{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px;background:oklch(0.2 0.02 230)}
+.feature .shot{border-radius:6px;overflow:hidden;cursor:zoom-in}
+.feature .shot img{width:100%;height:auto}
+.feature .body{padding:20px 24px 22px;display:flex;flex-direction:column;gap:12px}
+.feature h3{font-size:1.15rem}
+.feature p{font-size:.9rem;color:var(--ink-2);line-height:1.7}
+.feature .meta{font-size:.84rem}
+.feature .meta b{color:var(--ink);font-weight:600}
+.flow{display:flex;align-items:stretch;flex-wrap:nowrap;margin-top:2px}
+.flow .node{flex:1 1 0;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:8px 10px;display:flex;flex-direction:column;gap:2px;position:relative;margin-right:20px}
+.flow .node:last-child{margin-right:0}
+.flow .node:not(:last-child)::after{content:"→";position:absolute;right:-16px;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:.9rem}
+.flow .node b{font-size:.8rem;color:var(--ink);font-weight:700}
+.flow .node span{font-size:.72rem;color:var(--ink-2);line-height:1.4}
+.flow .node.dev{background:oklch(0.96 0.025 160);border-color:oklch(0.86 0.06 160)}
+.flow .node.srv{background:oklch(0.955 0.018 255);border-color:oklch(0.86 0.03 255)}
+.flow-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.74rem;color:var(--ink-2);margin-top:-4px}
+.flow-key .k::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:oklch(0.96 0.025 160);border:1px solid oklch(0.86 0.06 160)}
+.flow-key .k.srv::before{background:oklch(0.955 0.018 255);border-color:oklch(0.86 0.03 255)}
+.flow-key .k.link::before{background:var(--paper);border-color:var(--line)}
+.status{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.status > div{background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:10px 14px 12px}
+.status h4{font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:oklch(0.4 0.09 160);margin-bottom:6px}
+.status .todo h4{color:var(--accent-ink)}
+.status ul{list-style:none;display:flex;flex-direction:column;gap:5px}
+.status li{font-size:.82rem;color:var(--ink-2);line-height:1.5;padding-left:18px;position:relative}
+.status li::before{content:"✓";position:absolute;left:0;top:0;color:oklch(0.5 0.1 160);font-weight:700}
+.status .todo li::before{content:"◦";color:var(--accent-ink);font-size:1.1rem;line-height:1.2}
+.rt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.rt{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:5px}
+.rt .rt-tag{font-size:.7rem;font-weight:700;color:var(--navy);letter-spacing:.02em}
+.rt h4{font-family:var(--serif);font-size:.98rem;color:var(--ink);line-height:1.35}
+.rt p{font-size:.82rem;color:var(--ink-2);line-height:1.55}
+.sig{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin:-8px 0 18px}
+.sig .sig-l{font-size:.8rem;color:var(--ink-2);margin-right:2px}
+
 /* footer */
 footer{border-top:1px solid var(--line);margin-top:8px}
 .foot-in{max-width:1160px;margin:0 auto;padding:26px 24px 40px;font-size:.82rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:8px 24px}
@@ -202,6 +261,12 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
   .card-w{grid-template-columns:1fr}
   .card-w .thumb{min-height:200px}
   .news li{grid-template-columns:72px 1fr}
+  .pillars,.rt-grid,.status{grid-template-columns:1fr}
+  .feature .shots{grid-template-columns:1fr}
+  .flow{flex-direction:column}
+  .flow .node{margin-right:0;margin-bottom:18px}
+  .flow .node:last-child{margin-bottom:0}
+  .flow .node:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-18px;transform:translateX(-50%)}
 }
 @media (max-width:420px){
   .sidebar{grid-template-columns:110px minmax(0,1fr)}
@@ -221,12 +286,11 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
     <a class="brand" href="#top">Yulin Sun · 孙宇林</a>
     <nav class="nav-links" aria-label="Sections">
       <a href="#about" data-en="About" data-zh="关于">About</a>
-      <a href="#education" data-en="Education" data-zh="教育经历">Education</a>
       <a href="#research" data-en="Research" data-zh="研究">Research</a>
-      <a href="#grants" data-en="Grants" data-zh="项目">Grants</a>
-      <a href="#publications" data-en="Publications" data-zh="论文">Publications</a>
-      <a href="#ip" data-en="Patents" data-zh="专利软著">Patents</a>
+      <a href="#systems" data-en="Systems" data-zh="系统与工程">Systems</a>
       <a href="#competitions" data-en="Competitions" data-zh="竞赛">Competitions</a>
+      <a href="#grants" data-en="Leadership" data-zh="项目与带队">Leadership</a>
+      <a href="#publications" data-en="Publications" data-zh="论文">Publications</a>
       <a href="#honors" data-en="Honors" data-zh="荣誉">Honors</a>
       <a href="cv.html" data-en="CV" data-zh="简历">CV</a>
     </nav>
@@ -242,6 +306,7 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
       <h1>Yulin Sun</h1>
       <div class="zh-name">孙宇林</div>
       <p class="role" data-en="<strong>Ph.D. Candidate (Engineering)</strong>, Biomedical Engineering<br>SPIOE &amp; Medical School, Tianjin University<br>Advisor: Prof. Xiuyun Liu" data-zh="<strong>工学博士在读</strong>，生物医学工程<br>天津大学 精密仪器与光电子工程学院 · 医学院<br>导师：刘秀云 教授"><strong>Ph.D. Candidate (Engineering)</strong>, Biomedical Engineering<br>SPIOE &amp; Medical School, Tianjin University<br>Advisor: Prof. Xiuyun Liu</p>
+      <div class="focus"><span data-en="Neural decoding" data-zh="神经解码">Neural decoding</span><span data-en="Epilepsy AI" data-zh="癫痫 AI">Epilepsy AI</span><span data-en="Edge BCI systems" data-zh="边缘脑机接口系统">Edge BCI systems</span></div>
       <div class="links">
         <a href="mailto:syuri@tju.edu.cn"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>syuri@tju.edu.cn</a>
         <a href="https://scholar.google.com/citations?user=8Emm2v0AAAAJ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3 2 9l10 6 10-6-10-6Z"/><path d="M6 11.5V17c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5"/></svg>Google Scholar</a>
@@ -257,13 +322,45 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
   <main>
     <section id="about">
       <div class="sec-head"><h2 data-en="About" data-zh="关于我">About</h2></div>
-      <p class="lede" data-en="I am a Ph.D. candidate in Biomedical Engineering at Tianjin University, advised by Prof. Xiuyun Liu, in Prof. Dong Ming’s team. My research sits at the intersection of brain-computer interfaces and clinical neurophysiology, with a focus on epilepsy: deep-learning detection of seizures and interictal epileptiform discharges, sEEG-based epileptogenic network analysis, and digital-twin brain modeling. I lead a Youth Student Basic Research Project of the National Natural Science Foundation of China (NSFC) and was selected for the CAST Young Elite Scientists Sponsorship Program (Ph.D. track). My first-author work has appeared in npj Digital Medicine, Epilepsia, Expert Systems with Applications, and IEEE JBHI, with collaborative work at ICML (CCF-A). I also test my algorithms in competitions where the organizers set the data, devices, and scoring: in 2026 I took first place in four tracks at the national BCI conferences in Beijing and Shanghai. In the 2025–2026 academic year I was named Person of the Year of the School of Medicine’s “Beiyang Medical Star” honors."
-           data-zh="我是天津大学生物医学工程专业工学博士在读，导师为刘秀云教授，所在团队为明东教授团队。我的研究位于脑机接口与临床神经电生理的交叉地带，聚焦癫痫：基于深度学习的癫痫发作与发作间期痫样放电（IED）检测、基于立体定向脑电图（sEEG）的致痫网络分析，以及数字孪生脑建模。我主持国家自然科学基金青年学生基础研究项目（博士研究生），并入选中国科协青年人才托举工程博士生专项计划。一作成果发表于 npj Digital Medicine、Epilepsia、Expert Systems with Applications、IEEE JBHI，合作成果发表于 ICML（CCF-A）。我也把算法带到由主办方定数据、定设备、定评分的竞赛中检验：2026 年在北京、上海两大脑机接口大会上共获 4 个赛道第一。2025—2026 学年获评医学院“北洋医星”年度人物。">I am a Ph.D. candidate in Biomedical Engineering at Tianjin University, advised by Prof. Xiuyun Liu, in Prof. Dong Ming’s team. My research sits at the intersection of brain-computer interfaces and clinical neurophysiology, with a focus on epilepsy: deep-learning detection of seizures and interictal epileptiform discharges, sEEG-based epileptogenic network analysis, and digital-twin brain modeling. I lead a Youth Student Basic Research Project of the National Natural Science Foundation of China (NSFC) and was selected for the CAST Young Elite Scientists Sponsorship Program (Ph.D. track). My first-author work has appeared in npj Digital Medicine, Epilepsia, Expert Systems with Applications, and IEEE JBHI, with collaborative work at ICML (CCF-A). I also test my algorithms in competitions where the organizers set the data, devices, and scoring: in 2026 I took first place in four tracks at the national BCI conferences in Beijing and Shanghai. In the 2025–2026 academic year I was named Person of the Year of the School of Medicine’s “Beiyang Medical Star” honors.</p>
+      <p class="thesis" data-en="From brain signals to working systems: I find the clinical question, collect the data, build the decoder, and make it run on the device." data-zh="从脑信号到可用的系统：找准临床问题，采集数据，研发解码算法，再让它在设备上跑起来。">From brain signals to working systems: I find the clinical question, collect the data, build the decoder, and make it run on the device.</p>
+      <p class="lede" data-en="I am a Ph.D. candidate in Biomedical Engineering at Tianjin University, advised by Prof. Xiuyun Liu in Prof. Dong Ming’s team. I work on neural decoding for the clinic, with epilepsy as the main line: models that detect seizures and epileptiform discharges in scalp and intracranial EEG, patient-specific epileptic networks built as digital-twin brains (an NSFC project I lead as PI), and, in work now under way, speech decoding from sEEG on edge hardware. I test my algorithms where someone else holds the answers: since 2022 I have won 10 first prizes or higher in BCI competitions, each entered solo or as team leader, on signals from scalp EEG to single-neuron spikes. In the 2025–2026 academic year I was named Person of the Year of the School of Medicine’s “Beiyang Medical Star” honors." data-zh="我是天津大学生物医学工程专业工学博士在读，导师为刘秀云教授，所在团队为明东教授团队。我做面向临床的神经解码，以癫痫为主线：研发在头皮与颅内脑电中检测癫痫发作和痫样放电的模型；以数字孪生脑刻画每位患者的致痫网络（我主持的国家自然科学基金项目）；正在推进的新工作，是在边缘硬件上从 sEEG 解码言语。我习惯把算法放到“答案在别人手里”的盲测中检验：2022 年以来在脑机接口竞赛中获一等奖及以上 10 项，均为单人参赛或任队长，信号覆盖从头皮脑电到单神经元放电。2025—2026 学年获评医学院“北洋医星”年度人物。">I am a Ph.D. candidate in Biomedical Engineering at Tianjin University, advised by Prof. Xiuyun Liu in Prof. Dong Ming’s team. I work on neural decoding for the clinic, with epilepsy as the main line: models that detect seizures and epileptiform discharges in scalp and intracranial EEG, patient-specific epileptic networks built as digital-twin brains (an NSFC project I lead as PI), and, in work now under way, speech decoding from sEEG on edge hardware. I test my algorithms where someone else holds the answers: since 2022 I have won 10 first prizes or higher in BCI competitions, each entered solo or as team leader, on signals from scalp EEG to single-neuron spikes. In the 2025–2026 academic year I was named Person of the Year of the School of Medicine’s “Beiyang Medical Star” honors.</p>
       <div class="stats">
         <div class="stat"><b>4</b><span data-en="First-author papers in CAS Q1 / Top journals" data-zh="中科院一区/Top 期刊一作论文">First-author papers in CAS Q1 / Top journals</span></div>
-        <div class="stat"><b>NSFC</b><span data-en="National project as Principal Investigator, plus CAST Young Elite Scientists program" data-zh="主持国家自然科学基金项目，入选中国科协青年人才托举工程">National project as Principal Investigator, plus CAST Young Elite Scientists program</span></div>
+        <div class="stat"><b>NSFC</b><span data-en="Principal Investigator of a national grant; CAST Young Elite Scientists (Ph.D.)" data-zh="主持国家自然科学基金项目；入选中国科协青年人才托举工程">Principal Investigator of a national grant; CAST Young Elite Scientists (Ph.D.)</span></div>
         <div class="stat"><b>10</b><span data-en="First prizes or higher in BCI competitions, all solo or as team leader" data-zh="脑机接口竞赛一等奖及以上，均为单人或任队长">First prizes or higher in BCI competitions, all solo or as team leader</span></div>
         <div class="stat"><b>3</b><span data-en="Kaggle silver medals, solo (top 1–4% worldwide)" data-zh="Kaggle 银牌，单人参赛（全球前 1–4%）">Kaggle silver medals, solo (top 1–4% worldwide)</span></div>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <span class="p-k" data-en="Research" data-zh="学术研究">Research</span>
+          <h3 data-en="Clinical epilepsy AI, published and funded" data-zh="癫痫临床 AI：论文与基金">Clinical epilepsy AI, published and funded</h3>
+          <ul>
+            <li data-en="First author in npj Digital Medicine (IF 18.1), Epilepsia, ESWA and IEEE JBHI; co-author at ICML 2026" data-zh="npj Digital Medicine（IF 18.1）、Epilepsia、ESWA、IEEE JBHI 第一作者；ICML 2026 合作作者">First author in npj Digital Medicine (IF 18.1), Epilepsia, ESWA and IEEE JBHI; co-author at ICML 2026</li>
+            <li data-en="PI of an NSFC project: patient-specific digital-twin brains built from sEEG, to simulate interventions before surgery" data-zh="主持国自然项目：基于 sEEG 构建患者个体化数字孪生脑，在术前模拟干预">PI of an NSFC project: patient-specific digital-twin brains built from sEEG, to simulate interventions before surgery</li>
+            <li data-en="Reviewer for ICLR 2027 and four journals in the field" data-zh="ICLR 2027 及本领域 4 家期刊审稿人">Reviewer for ICLR 2027 and four journals in the field</li>
+          </ul>
+          <a class="p-more" href="#research" data-en="Research →" data-zh="查看研究 →">Research →</a>
+        </div>
+        <div class="pillar alg">
+          <span class="p-k" data-en="Algorithms" data-zh="算法">Algorithms</span>
+          <h3 data-en="Decoders that win blind tests" data-zh="经得起盲测的解码算法">Decoders that win blind tests</h3>
+          <ul>
+            <li data-en="2026: first place in four tracks in Beijing and Shanghai: emotion, brainprint, sEEG Chinese characters, epidural ECoG motor decoding" data-zh="2026 年北京、上海两大会 4 个赛道第一：情绪识别、脑纹识别、SEEG 中文单字、硬膜外脑电运动解码">2026: first place in four tracks in Beijing and Shanghai: emotion, brainprint, sEEG Chinese characters, epidural ECoG motor decoding</li>
+            <li data-en="Every recording scale: scalp EEG, cortical ECoG, depth sEEG and single-neuron spikes" data-zh="覆盖各尺度记录：头皮脑电、皮层脑电、深部 sEEG、单神经元放电">Every recording scale: scalp EEG, cortical ECoG, depth sEEG and single-neuron spikes</li>
+            <li data-en="VIPEEGNet ranks 2nd of 2,767 algorithms with 0.7% of the winner’s parameters; three solo Kaggle silver medals" data-zh="VIPEEGNet 在 2,767 个算法中排名第 2，参数量仅为第 1 名的 0.7%；Kaggle 单人银牌 3 枚">VIPEEGNet ranks 2nd of 2,767 algorithms with 0.7% of the winner’s parameters; three solo Kaggle silver medals</li>
+          </ul>
+          <a class="p-more" href="#competitions" data-en="Competitions →" data-zh="查看竞赛 →">Competitions →</a>
+        </div>
+        <div class="pillar sys">
+          <span class="p-k" data-en="Systems" data-zh="软硬件系统">Systems</span>
+          <h3 data-en="From model to device" data-zh="从模型到设备">From model to device</h3>
+          <ul>
+            <li data-en="Leading an edge speech-BCI prototype: an 8-bit sEEG decoder for an FPGA, a local LLM and speech synthesis" data-zh="主导边缘端言语脑机接口原型：面向 FPGA 的 8 位整数 sEEG 解码器、本地大模型组句、语音合成">Leading an edge speech-BCI prototype: an 8-bit sEEG decoder for an FPGA, a local LLM and speech synthesis</li>
+            <li data-en="Real-time by design: causal sleep staging in 0.18 s per epoch; brainprint identification on CPU only" data-zh="按实时要求设计：因果睡眠分期每段 0.18 秒出结果；脑纹识别纯 CPU 运行">Real-time by design: causal sleep staging in 0.18 s per epoch; brainprint identification on CPU only</li>
+            <li data-en="Clinical acquisition: bedside sEEG paradigms since 2019; a synchronized wireless-EEG and eye-tracking platform" data-zh="临床采集：2019 年起开展床旁 sEEG 范式采集；搭建无线脑电与眼动同步平台">Clinical acquisition: bedside sEEG paradigms since 2019; a synchronized wireless-EEG and eye-tracking platform</li>
+          </ul>
+          <a class="p-more" href="#systems" data-en="Systems →" data-zh="查看系统 →">Systems →</a>
+        </div>
       </div>
     </section>
 
@@ -276,30 +373,24 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
         <li><time>2026.10</time><span data-en="Invited reviewer for <b>ICLR 2027</b>." data-zh="受邀担任 <b>ICLR 2027</b> 审稿人。">Invited reviewer for <b>ICLR 2027</b>.</span></li>
         <li><time>2026.07</time><span data-en="Named an <b>Outstanding Individual in Science &amp; Technology Innovation</b> (2025) by Tianjin University." data-zh="获评天津大学 2025 年度<b>科技创新先进个人</b>。">Named an <b>Outstanding Individual in Science &amp; Technology Innovation</b> (2025) by Tianjin University.</span></li>
         <li><time>2026.07</time><span data-en="<b>First Prize (Grand Final)</b>, 2026 WRC BCI Controlled Robot Contest — upper-limb motor-imagery classification with sensory-motor electrical stimulation cues." data-zh="获 2026 世界机器人大赛 BCI 脑控机器人大赛<b>总决赛一等奖</b>（基于感觉肌肉电刺激提示的上肢运动想象分类赛项）。"><b>First Prize (Grand Final)</b>, 2026 WRC BCI Controlled Robot Contest — upper-limb motor-imagery classification with sensory-motor electrical stimulation cues.</span></li>
-        <li><time>2026.01</time><span data-en="Co-authored paper “EpiTwin” accepted by <b>ICML 2026</b> (CCF-A)." data-zh="合作论文 “EpiTwin” 被 <b>ICML 2026</b>（CCF-A）录用。">Co-authored paper “EpiTwin” accepted by <b>ICML 2026</b> (CCF-A).</span></li>
-        <li><time>2025.12</time><span data-en="Received the <b>“Chuxin” Scholarship</b> of Tianjin University." data-zh="获天津大学<b>“初心奖学金”</b>。">Received the <b>“Chuxin” Scholarship</b> of Tianjin University.</span></li>
-        <li><time>2025.08</time><span data-en="<b>Grand Prize (National Champion)</b>, WRC BCI Controlled Robot Contest 2025 — ECoG-based limb-motion decoding." data-zh="获 2025 世界机器人大赛 BCI 脑控机器人大赛<b>特等奖</b>（基于皮层脑电的肢体运动辨识赛项）。"><b>Grand Prize (National Champion)</b>, WRC BCI Controlled Robot Contest 2025 — ECoG-based limb-motion decoding.</span></li>
-        <li><time>2025</time><span data-en="Granted the <b>NSFC Youth Student Basic Research Project</b> (Ph.D.); selected for the <b>CAST Young Elite Scientists Sponsorship Program</b> (Ph.D. track)." data-zh="获批<b>国家自然科学基金青年学生基础研究项目</b>（博士研究生）；入选<b>中国科协青年人才托举工程</b>博士生专项计划。">Granted the <b>NSFC Youth Student Basic Research Project</b> (Ph.D.); selected for the <b>CAST Young Elite Scientists Sponsorship Program</b> (Ph.D. track).</span></li>
-        <li><time>2025</time><span data-en="First-author papers published in <b>npj Digital Medicine</b>, <b>Epilepsia</b>, and <b>Expert Systems with Applications</b>." data-zh="三篇一作论文分别发表于 <b>npj Digital Medicine</b>、<b>Epilepsia</b> 与 <b>Expert Systems with Applications</b>。">First-author papers published in <b>npj Digital Medicine</b>, <b>Epilepsia</b>, and <b>Expert Systems with Applications</b>.</span></li>
       </ul>
-    </section>
-
-    <section id="education">
-      <div class="sec-head"><h2 data-en="Education" data-zh="教育经历">Education</h2><span class="zh" data-en="Tianjin University throughout" data-zh="天津大学贯通培养">Tianjin University throughout</span></div>
-      <ul class="news">
-        <li><time>2023.09 —</time><span data-en="<b>Ph.D. candidate (Engineering), Biomedical Engineering</b> — School of Precision Instruments and Opto-Electronics Engineering &amp; Medical School, Tianjin University." data-zh="<b>生物医学工程 工学博士在读</b>——天津大学精密仪器与光电子工程学院 · 医学院。"><b>Ph.D. candidate (Engineering), Biomedical Engineering</b> — School of Precision Instruments and Opto-Electronics Engineering &amp; Medical School, Tianjin University.</span></li>
-        <li><time>2020.09 — 2023.06</time><span data-en="<b>M.Med., Biomedical Engineering</b> — Institute of Medical Engineering and Translational Medicine, Tianjin University." data-zh="<b>生物医学工程 医学硕士</b>——天津大学医学工程与转化医学研究院。"><b>M.Med., Biomedical Engineering</b> — Institute of Medical Engineering and Translational Medicine, Tianjin University.</span></li>
-        <li><time>2016.09 — 2020.06</time><span data-en="<b>B.Eng., Biomedical Engineering</b> — School of Precision Instruments and Opto-Electronics Engineering, Tianjin University." data-zh="<b>生物医学工程 工学学士</b>——天津大学精密仪器与光电子工程学院。"><b>B.Eng., Biomedical Engineering</b> — School of Precision Instruments and Opto-Electronics Engineering, Tianjin University.</span></li>
-      </ul>
+      <details class="more-news">
+        <summary data-en="Earlier news" data-zh="更早的近况">Earlier news</summary>
+        <ul class="news">
+          <li><time>2026.01</time><span data-en="Co-authored paper “EpiTwin” accepted by <b>ICML 2026</b> (CCF-A)." data-zh="合作论文 “EpiTwin” 被 <b>ICML 2026</b>（CCF-A）录用。">Co-authored paper “EpiTwin” accepted by <b>ICML 2026</b> (CCF-A).</span></li>
+          <li><time>2025.12</time><span data-en="Received the <b>“Chuxin” Scholarship</b> of Tianjin University." data-zh="获天津大学<b>“初心奖学金”</b>。">Received the <b>“Chuxin” Scholarship</b> of Tianjin University.</span></li>
+          <li><time>2025.08</time><span data-en="<b>Grand Prize (National Champion)</b>, WRC BCI Controlled Robot Contest 2025 — ECoG-based limb-motion decoding." data-zh="获 2025 世界机器人大赛 BCI 脑控机器人大赛<b>特等奖</b>（基于皮层脑电的肢体运动辨识赛项）。"><b>Grand Prize (National Champion)</b>, WRC BCI Controlled Robot Contest 2025 — ECoG-based limb-motion decoding.</span></li>
+          <li><time>2025</time><span data-en="Granted the <b>NSFC Youth Student Basic Research Project</b> (Ph.D.); selected for the <b>CAST Young Elite Scientists Sponsorship Program</b> (Ph.D. track)." data-zh="获批<b>国家自然科学基金青年学生基础研究项目</b>（博士研究生）；入选<b>中国科协青年人才托举工程</b>博士生专项计划。">Granted the <b>NSFC Youth Student Basic Research Project</b> (Ph.D.); selected for the <b>CAST Young Elite Scientists Sponsorship Program</b> (Ph.D. track).</span></li>
+          <li><time>2025</time><span data-en="First-author papers published in <b>npj Digital Medicine</b>, <b>Epilepsia</b>, and <b>Expert Systems with Applications</b>." data-zh="三篇一作论文分别发表于 <b>npj Digital Medicine</b>、<b>Epilepsia</b> 与 <b>Expert Systems with Applications</b>。">First-author papers published in <b>npj Digital Medicine</b>, <b>Epilepsia</b>, and <b>Expert Systems with Applications</b>.</span></li>
+        </ul>
+      </details>
     </section>
 
     <section id="research">
-      <div class="sec-head"><h2 data-en="Research" data-zh="研究工作">Research</h2></div>
-
+      <div class="sec-head"><h2 data-en="Research" data-zh="研究工作">Research</h2><span class="zh" data-en="Epilepsy as the main line" data-zh="以癫痫为主线">Epilepsy as the main line</span></div>
+      <p class="sec-lede" data-en="About a third of people with epilepsy do not respond to medication. Their care depends on reading long EEG recordings correctly and on finding where seizures start. I build detectors that clinicians can use (published), model each patient’s epileptic network (NSFC-funded), and collect the clinical recordings these models need." data-zh="约三分之一的癫痫患者药物控制不佳，诊疗依赖于正确判读长程脑电、找到发作起源。我研发可供临床使用的检测模型（已发表），为每位患者建模致痫网络（国自然资助），并采集这些模型所需的临床数据。">About a third of people with epilepsy do not respond to medication. Their care depends on reading long EEG recordings correctly and on finding where seizures start. I build detectors that clinicians can use (published), model each patient’s epileptic network (NSFC-funded), and collect the clinical recordings these models need.</p>
       <h3 class="sub-h"><span class="bar"></span><span data-en="Epilepsy: Seizure &amp; IED Detection (Published)" data-zh="癫痫发作与痫样放电检测（已发表）">Epilepsy: Seizure &amp; IED Detection (Published)</span></h3>
       <p class="sub-note" data-en="My main line of work: making EEG/iEEG-based epilepsy monitoring accurate, interpretable, and deployable — from continuous seizure detection to interictal epileptiform discharge (IED) analysis and harmful-brain-activity classification." data-zh="我的主线工作：让基于头皮/颅内脑电的癫痫监测更准确、可解释、可落地——从长程发作检测到发作间期痫样放电（IED）分析，再到有害脑活动分类。">My main line of work: making EEG/iEEG-based epilepsy monitoring accurate, interpretable, and deployable — from continuous seizure detection to interictal epileptiform discharge (IED) analysis and harmful-brain-activity classification.</p>
-      <div class="facts" style="margin-bottom:16px"><span class="fact" data-en="Deployed on 2 × NVIDIA RTX 5090 GPUs" data-zh="部署：双 NVIDIA RTX 5090 GPU">Deployed on 2 × NVIDIA RTX 5090 GPUs</span></div>
-
       <div class="cards">
         <article class="card">
           <div class="thumb"><img src="assets/img/paper-npj-2025.jpg" alt="npj Digital Medicine paper figure" loading="lazy"></div>
@@ -357,8 +448,7 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
         </article>
       </div>
 
-      <h3 class="sub-h"><span class="bar"></span><span data-en="Ongoing Work" data-zh="在研工作">Ongoing Work</span></h3>
-
+      <h3 class="sub-h"><span class="bar"></span><span data-en="Patient-Specific Epileptic Networks (NSFC, Ongoing)" data-zh="患者个体化致痫网络（国自然，在研）">Patient-Specific Epileptic Networks (NSFC, Ongoing)</span></h3>
       <div class="cards-wide">
         <article class="card-w">
           <div class="thumb"><img src="assets/img/digital-twin-brain.jpg" alt="Digital twin brain concept illustration" loading="lazy"></div>
@@ -375,7 +465,29 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
             <span class="ai-tag" data-en="Concept illustration (AI-generated); results pending publication." data-zh="示意图为 AI 生成，研究成果待发表。">Concept illustration (AI-generated); results pending publication.</span>
           </div>
         </article>
+      </div>
 
+      <h3 class="sub-h"><span class="bar"></span><span data-en="Clinical Recordings I Collect (Ongoing)" data-zh="自主采集的临床数据（在研）">Clinical Recordings I Collect (Ongoing)</span></h3>
+      <div class="cards-wide">
+        <article class="card-w">
+          <div class="thumb"><img src="assets/img/seeg-scene-ai.jpg" alt="Illustration of sEEG paradigm acquisition (AI-generated)" loading="lazy"></div>
+          <div class="body">
+            <span class="venue blue" data-en="sEEG Paradigm · Ongoing" data-zh="sEEG 范式研究 · 在研">sEEG Paradigm · Ongoing</span>
+            <h3 data-en="Emotion &amp; Speech Paradigms in sEEG-Monitored Patients" data-zh="sEEG 监测患者的情绪与言语分析范式">Emotion &amp; Speech Paradigms in sEEG-Monitored Patients</h3>
+            <p data-en="A long-running effort (2019–present, since my master’s years): more than 30 sEEG-monitored patients enrolled in emotion and speech paradigms, recorded on a Natus clinical EEG system with synchronized event marking; analysis spans high-gamma activity and ERPs across implanted brain regions." data-zh="自 2019 年（硕士阶段）持续至今：累计 30 余例 sEEG 监测患者完成情绪与言语范式采集，使用临床主流的 Natus 脑电系统，配合同步事件打标；分析覆盖植入脑区的高频 gamma 与 ERP。">A long-running effort (2019–present, since my master’s years): more than 30 sEEG-monitored patients enrolled in emotion and speech paradigms, recorded on a Natus clinical EEG system with synchronized event marking; analysis spans high-gamma activity and ERPs across implanted brain regions.</p>
+            <div class="facts">
+              <span class="fact" data-en="2019–present" data-zh="2019 年至今">2019–present</span>
+              <span class="fact" data-en="30+ sEEG patients" data-zh="30 余例 sEEG 患者">30+ sEEG patients</span>
+              <span class="fact" data-en="Natus clinical EEG system" data-zh="Natus 临床脑电系统">Natus clinical EEG system</span>
+              <span class="fact" data-en="Emotion &amp; speech tasks" data-zh="情绪与言语任务">Emotion &amp; speech tasks</span>
+            </div>
+            <div class="img-row">
+              <div class="mini"><img src="assets/img/seeg-scene-real.jpg" alt="Bedside sEEG acquisition scene" loading="lazy" style="object-position:center 40%"></div>
+              <div class="mini"><img src="assets/img/seeg-electrode.jpg" alt="sEEG electrode brain-region schematic" loading="lazy"></div>
+            </div>
+            <span class="ai-tag" data-en="Main illustration AI-generated; bottom row: bedside acquisition and electrode-region schematic." data-zh="主图为 AI 生成示意；下排为床旁采集场景与电极脑区示意。">Main illustration AI-generated; bottom row: bedside acquisition and electrode-region schematic.</span>
+          </div>
+        </article>
         <article class="card-w">
           <div class="thumb"><img src="assets/img/migraine-scene-ai.jpg" alt="Illustration of the migraine EEG acquisition scene (AI-generated)" loading="lazy"></div>
           <div class="body">
@@ -401,29 +513,11 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
             <span class="ai-tag" data-en="Main: AI-generated scene illustration. Top row: acquisition scene, testing room, and equipment; bottom row: paradigm screens." data-zh="主图为 AI 生成示意；上排为采集场景、测试房间与设备，下排为范式界面。">Main: AI-generated scene illustration. Top row: acquisition scene, testing room, and equipment; bottom row: paradigm screens.</span>
           </div>
         </article>
+      </div>
 
-        <article class="card-w">
-          <div class="thumb"><img src="assets/img/seeg-scene-ai.jpg" alt="Illustration of sEEG paradigm acquisition (AI-generated)" loading="lazy"></div>
-          <div class="body">
-            <span class="venue blue" data-en="sEEG Paradigm · Ongoing" data-zh="sEEG 范式研究 · 在研">sEEG Paradigm · Ongoing</span>
-            <h3 data-en="Emotion &amp; Speech Paradigms in sEEG-Monitored Patients" data-zh="sEEG 监测患者的情绪与言语分析范式">Emotion &amp; Speech Paradigms in sEEG-Monitored Patients</h3>
-            <p data-en="A long-running effort (2019–present, since my master’s years): more than 30 sEEG-monitored patients enrolled in emotion and speech paradigms, recorded on a Natus clinical EEG system with synchronized event marking; analysis spans high-gamma activity and ERPs across implanted brain regions." data-zh="自 2019 年（硕士阶段）持续至今：累计 30 余例 sEEG 监测患者完成情绪与言语范式采集，使用临床主流的 Natus 脑电系统，配合同步事件打标；分析覆盖植入脑区的高频 gamma 与 ERP。">A long-running effort (2019–present, since my master’s years): more than 30 sEEG-monitored patients enrolled in emotion and speech paradigms, recorded on a Natus clinical EEG system with synchronized event marking; analysis spans high-gamma activity and ERPs across implanted brain regions.</p>
-            <div class="facts">
-              <span class="fact" data-en="2019–present" data-zh="2019 年至今">2019–present</span>
-              <span class="fact" data-en="30+ sEEG patients" data-zh="30 余例 sEEG 患者">30+ sEEG patients</span>
-              <span class="fact" data-en="Natus clinical EEG system" data-zh="Natus 临床脑电系统">Natus clinical EEG system</span>
-              <span class="fact" data-en="Emotion &amp; speech tasks" data-zh="情绪与言语任务">Emotion &amp; speech tasks</span>
-            </div>
-            <div class="img-row">
-              <div class="mini"><img src="assets/img/seeg-scene-real.jpg" alt="Bedside sEEG acquisition scene" loading="lazy" style="object-position:center 40%"></div>
-              <div class="mini"><img src="assets/img/seeg-electrode.jpg" alt="sEEG electrode brain-region schematic" loading="lazy"></div>
-            </div>
-            <span class="ai-tag" data-en="Main illustration AI-generated; bottom row: bedside acquisition and electrode-region schematic." data-zh="主图为 AI 生成示意；下排为床旁采集场景与电极脑区示意。">Main illustration AI-generated; bottom row: bedside acquisition and electrode-region schematic.</span>
-          </div>
-        </article>
-
-        <article class="card-w">
-          <div class="ph"></div>
+      <h3 class="sub-h"><span class="bar"></span><span data-en="Beyond the Main Line" data-zh="主线之外">Beyond the Main Line</span></h3>
+      <div class="cards-wide">
+        <article class="card-w slim">
           <div class="body">
             <span class="venue blue" data-en="Multi-omics · Ongoing" data-zh="多组学研究 · 在研">Multi-omics · Ongoing</span>
             <h3 data-en="Multi-Omics Analysis of Hydrocephalus" data-zh="脑积水的多组学分析">Multi-Omics Analysis of Hydrocephalus</h3>
@@ -433,75 +527,63 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
       </div>
     </section>
 
-    <section id="grants">
-      <div class="sec-head"><h2 data-en="Grants &amp; Programs" data-zh="科研项目与人才计划">Grants &amp; Programs</h2></div>
-      <ul class="news">
-        <li><time>2025.12</time><span data-en="<b>Principal Investigator</b> — Youth Student Basic Research Project (Ph.D.), National Natural Science Foundation of China (NSFC), No. 825B2056, 2026–2027. National-level, ¥300,000. Topic: digital-twin brain modeling combined with sEEG to simulate interventions before surgery and optimize treatment of drug-resistant epilepsy." data-zh="<b>主持</b>——国家自然科学基金青年学生基础研究项目（博士研究生），批准号 825B2056，2026—2027，国家级，资助 30 万元。方向：以数字孪生脑结合 sEEG 在术前模拟干预，优化难治性癫痫治疗策略。"><b>Principal Investigator</b> — Youth Student Basic Research Project (Ph.D.), National Natural Science Foundation of China (NSFC), No. 825B2056, 2026–2027. National-level, ¥300,000. Topic: digital-twin brain modeling combined with sEEG to simulate interventions before surgery and optimize treatment of drug-resistant epilepsy.</span></li>
-        <li><time>2025.12</time><span data-en="<b>Recipient</b> — Young Elite Scientists Sponsorship Program, Ph.D. track, China Association for Science and Technology (CAST). National-level talent program." data-zh="<b>入选</b>——中国科协青年人才托举工程博士生专项计划，国家级人才计划。"><b>Recipient</b> — Young Elite Scientists Sponsorship Program, Ph.D. track, China Association for Science and Technology (CAST). National-level talent program.</span></li>
-        <li><time>2023.10</time><span data-en="<b>Funded Ph.D. student</b> — Postgraduate Top-Notch Innovation Reward Program, Tianjin University (project led by Prof. Xiuyun Liu: multimodal data-driven mechanisms of epileptic networks). I am responsible for epileptic brain-network modeling." data-zh="<b>资助博士生</b>——天津大学研究生文理拔尖创新奖励计划（项目负责人刘秀云教授：多模态数据驱动的癫痫网络结构与功能动态机制研究），本人负责癫痫脑网络建模。"><b>Funded Ph.D. student</b> — Postgraduate Top-Notch Innovation Reward Program, Tianjin University (project led by Prof. Xiuyun Liu: multimodal data-driven mechanisms of epileptic networks). I am responsible for epileptic brain-network modeling.</span></li>
-        <li><time>2021—</time><span data-en="<b>Key participant</b> — four national and provincial projects: National Key R&amp;D Program of China (2021YFF1200600); Tianjin Major Science and Technology Project (24ZXZSSS00510); two NSFC General Projects (62376191, 82472098)." data-zh="<b>骨干参与</b>——国家及省部级课题 4 项：国家重点研发计划（2021YFF1200600）；天津市科技重大专项（24ZXZSSS00510）；国家自然科学基金面上项目 2 项（62376191、82472098）。"><b>Key participant</b> — four national and provincial projects: National Key R&amp;D Program of China (2021YFF1200600); Tianjin Major Science and Technology Project (24ZXZSSS00510); two NSFC General Projects (62376191, 82472098).</span></li>
-      </ul>
-    </section>
+    <section id="systems">
+      <div class="sec-head"><h2 data-en="Systems &amp; Engineering" data-zh="系统与工程">Systems &amp; Engineering</h2><span class="zh" data-en="From model to device" data-zh="从模型到设备">From model to device</span></div>
+      <p class="sec-lede" data-en="A decoder helps patients only when it runs where they are: on a bedside monitor, a wearable, or hardware next to an implant. I plan for latency, memory and verification from the start, and I build the acquisition setups that feed the models." data-zh="解码器只有在患者身边跑起来才真正有用：床旁监护仪、可穿戴设备，或植入体旁的硬件。我从一开始就把延迟、内存和验证纳入设计，也亲手搭建为模型供数的采集平台。">A decoder helps patients only when it runs where they are: on a bedside monitor, a wearable, or hardware next to an implant. I plan for latency, memory and verification from the start, and I build the acquisition setups that feed the models.</p>
 
-    <section id="publications">
-      <div class="sec-head"><h2 data-en="Publications" data-zh="论文发表">Publications</h2></div>
-      <ul class="pub">
-        <li>
-          <span class="yr">2025</span>
-          <div>
-            <h3 data-en="An Automated Classifier of Harmful Brain Activities for Clinical Usage Based on a Vision-Inspired Pre-trained Framework" data-zh="基于视觉启发预训练框架的临床级有害脑活动自动分类器">An Automated Classifier of Harmful Brain Activities for Clinical Usage Based on a Vision-Inspired Pre-trained Framework</h3>
-            <p class="authors"><b class="me">Yulin Sun</b>, Xiaopeng Si, Runnan He, Xiao Hu, Peter Smielewski, Wenlong Wang, Xiaoguang Tong, Wei Yue, Meijun Pang, Kuo Zhang, Xizi Song, <b>Dong Ming</b>, <b>Xiuyun Liu</b></p>
-            <div class="venue-line"><span class="venue">npj Digital Medicine</span><span class="cite">8: 768</span><span class="jt">CAS Q1 Top · IF 18.1 (5-yr 19.7)</span><a class="doi" href="https://doi.org/10.1038/s41746-025-02154-4" target="_blank" rel="noopener">DOI</a></div>
+      <h3 class="sub-h"><span class="bar"></span><span data-en="Featured · Edge Speech BCI (In Progress)" data-zh="重点项目 · 边缘端言语脑机接口（进行中）">Featured · Edge Speech BCI (In Progress)</span></h3>
+      <article class="feature">
+        <div class="shots">
+          <div class="shot"><img src="assets/img/speech-bci-device.jpg" alt="Demo interface: words decoded on the device, sentence assembled on the server, speech played on the device" loading="lazy" width="1440" height="900"></div>
+          <div class="shot"><img src="assets/img/speech-bci-story.jpg" alt="Demo interface: word-by-word decoding with candidate scores, then sentence assembly by a language model" loading="lazy" width="1440" height="835"></div>
+        </div>
+        <div class="body">
+          <div class="venue-line"><span class="venue blue" data-en="Speech BCI · sEEG · FPGA · LLM" data-zh="言语脑机接口 · sEEG · FPGA · 大模型">Speech BCI · sEEG · FPGA · LLM</span><span class="role-b" data-en="Project lead" data-zh="项目负责人">Project lead</span></div>
+          <h3 data-en="From Intracranial Signals to a Spoken Sentence, on an Edge Device" data-zh="从颅内脑电到说出一句话：在边缘设备上完成">From Intracranial Signals to a Spoken Sentence, on an Edge Device</h3>
+          <p data-en="Built for patients who can still form words but can no longer say them. A causal 8-bit integer decoder reads sEEG and ranks candidate words; a local 8B language model (Qwen3-8B) assembles them into a sentence; speech synthesis says it aloud. The device sends out only candidate words, never raw brain signals. If the network drops, a 1 MB lookup table distilled from the language model assembles the sentence on the device, and it still speaks. The demo replays the public Du-IN sEEG dataset and builds on our first-prize work on Chinese-character decoding in Shanghai." data-zh="面向“想得清、说不出”的患者。因果的 8 位整数解码器读取 sEEG，给出候选词排序；本地 8B 大模型（Qwen3-8B）把候选词组成句子；语音合成把句子读出来。设备只向外发送候选词，不上传原始脑电；断网时，由大模型蒸馏出的 1 MB 查找表在设备内组句，照样发声。演示回放公开的 Du-IN sEEG 数据集，延续了我们在上海获一等奖的中文单字解码工作。">Built for patients who can still form words but can no longer say them. A causal 8-bit integer decoder reads sEEG and ranks candidate words; a local 8B language model (Qwen3-8B) assembles them into a sentence; speech synthesis says it aloud. The device sends out only candidate words, never raw brain signals. If the network drops, a 1 MB lookup table distilled from the language model assembles the sentence on the device, and it still speaks. The demo replays the public Du-IN sEEG dataset and builds on our first-prize work on Chinese-character decoding in Shanghai.</p>
+          <div class="flow" role="list" aria-label="System pipeline">
+            <div class="node dev" role="listitem"><b>sEEG</b><span data-en="16 channels · 1 kHz" data-zh="16 通道 · 1 kHz">16 channels · 1 kHz</span></div>
+            <div class="node dev" role="listitem"><b data-en="INT8 causal decoder" data-zh="INT8 因果解码">INT8 causal decoder</b><span data-en="target: AMD Kria KR260 FPGA" data-zh="目标平台：AMD Kria KR260 FPGA">target: AMD Kria KR260 FPGA</span></div>
+            <div class="node" role="listitem"><b data-en="Candidate words" data-zh="候选词">Candidate words</b><span data-en="words and scores only, no brain signals" data-zh="只有候选词和分数，不含脑电">words and scores only, no brain signals</span></div>
+            <div class="node srv" role="listitem"><b data-en="Sentence assembly" data-zh="组句">Sentence assembly</b><span data-en="local 8B LLM; offline: 1 MB table on the device" data-zh="本地 8B 大模型；断网时用设备内 1 MB 表">local 8B LLM; offline: 1 MB table on the device</span></div>
+            <div class="node dev" role="listitem"><b data-en="Speech" data-zh="发声">Speech</b><span data-en="synthesis, played on the device" data-zh="语音合成，设备播放">synthesis, played on the device</span></div>
           </div>
-        </li>
-        <li>
-          <span class="yr">2025</span>
-          <div>
-            <h3 data-en="Deep Learning-Based Classification and Segmentation of Interictal Epileptiform Discharges Using Multichannel Electroencephalography" data-zh="基于深度学习的多通道脑电发作间期痫样放电分类与分割">Deep Learning-Based Classification and Segmentation of Interictal Epileptiform Discharges Using Multichannel Electroencephalography</h3>
-            <p class="authors"><b class="me">Yulin Sun</b>, Min Guan, Xun Chen, Fengling Feng, Runnan He, Lian Huang, Xiaoguang Tong, Huan Zhou, <b>Xiuyun Liu</b>, <b>Dong Ming</b></p>
-            <div class="venue-line"><span class="venue">Epilepsia</span><span class="cite">66(9): 3398–3410</span><span class="jt">CAS Q1 Top · IF 5.6 (5-yr 6.6)</span><a class="doi" href="https://doi.org/10.1111/epi.18463" target="_blank" rel="noopener">DOI</a></div>
+          <div class="flow-key"><span class="k" data-en="On the device" data-zh="设备端">On the device</span><span class="k srv" data-en="On the server" data-zh="服务器端">On the server</span><span class="k link" data-en="Uplink" data-zh="上行数据">Uplink</span></div>
+          <div class="status">
+            <div class="done">
+              <h4 data-en="Done" data-zh="已完成">Done</h4>
+              <ul>
+                <li data-en="End-to-end demo (signal replay → integer decoding → LLM sentence → speech), packaged as an offline Windows installer and tested on a laptop" data-zh="端到端演示（信号回放 → 整数解码 → 大模型组句 → 语音合成），打包为 Windows 离线安装包并在笔记本上实测跑通">End-to-end demo (signal replay → integer decoding → LLM sentence → speech), packaged as an offline Windows installer and tested on a laptop</li>
+                <li data-en="Integer-semantics spec and C++ reference, bit-exact with Python on all 1,671 trials (ASan/UBSan clean)" data-zh="整数语义规格与 C++ 参考实现，全部 1,671 个试次与 Python 逐位一致（ASan/UBSan 通过）">Integer-semantics spec and C++ reference, bit-exact with Python on all 1,671 trials (ASan/UBSan clean)</li>
+                <li data-en="HLS kernel source written and bit-exact with the reference in a g++ pre-simulation, checked against layer-by-layer golden vectors" data-zh="HLS 内核源码完成，g++ 预仿真与参考实现逐位一致，逐层对照黄金测试向量">HLS kernel source written and bit-exact with the reference in a g++ pre-simulation, checked against layer-by-layer golden vectors</li>
+                <li data-en="Device–server split with automatic offline fallback, verified end to end on a simulated board" data-zh="设备—服务器分工与断网自动回退，已在模拟板上端到端验证">Device–server split with automatic offline fallback, verified end to end on a simulated board</li>
+              </ul>
+            </div>
+            <div class="todo">
+              <h4 data-en="In progress" data-zh="进行中">In progress</h4>
+              <ul>
+                <li data-en="Vitis HLS simulation and synthesis, then on-board latency, power and resource measurements on the KR260" data-zh="Vitis HLS 仿真与综合，以及 KR260 上板的延迟、功耗与资源实测">Vitis HLS simulation and synthesis, then on-board latency, power and resource measurements on the KR260</li>
+                <li data-en="A 12-subject evaluation under a frozen protocol" data-zh="冻结协议下的 12 名被试正式评估">A 12-subject evaluation under a frozen protocol</li>
+                <li data-en="First paper" data-zh="第一篇论文">First paper</li>
+              </ul>
+            </div>
           </div>
-        </li>
-        <li>
-          <span class="yr">2025</span>
-          <div>
-            <h3 data-en="Multi-Task Transformer Network for Subject-Independent iEEG Seizure Detection" data-zh="面向跨被试颅内脑电发作检测的多任务 Transformer 网络">Multi-Task Transformer Network for Subject-Independent iEEG Seizure Detection</h3>
-            <p class="authors"><b class="me">Yulin Sun</b>, Longlong Cheng, Xiaopeng Si, Runnan He, Tania Pereira, Meijun Pang, Kuo Zhang, Xin Song, <b>Dong Ming</b>, <b>Xiuyun Liu</b></p>
-            <div class="venue-line"><span class="venue">Expert Systems with Applications</span><span class="cite">268: 126282</span><span class="jt">CAS Q1 Top · IF 9.4 (5-yr 9.0)</span><a class="doi" href="https://doi.org/10.1016/j.eswa.2024.126282" target="_blank" rel="noopener">DOI</a></div>
-          </div>
-        </li>
-        <li>
-          <span class="yr">2022</span>
-          <div>
-            <h3 data-en="Continuous Seizure Detection Based on Transformer and Long-Term iEEG" data-zh="基于 Transformer 与长程颅内脑电的连续癫痫发作检测">Continuous Seizure Detection Based on Transformer and Long-Term iEEG</h3>
-            <p class="authors"><b class="me">Yulin Sun</b>, Weipeng Jin, Xiaopeng Si, Xingjian Zhang, Jiale Cao, Le Wang, Shaoya Yin, <b>Dong Ming</b></p>
-            <div class="venue-line"><span class="venue">IEEE Journal of Biomedical and Health Informatics</span><span class="cite">26(11): 5418–5427</span><span class="jt" data-en="CAS Q1 subfield · Top · IF 7.7 (5-yr 8.0)" data-zh="中科院小类一区 Top · IF 7.7（5 年 8.0）">CAS Q1 subfield · Top · IF 7.7 (5-yr 8.0)</span><a class="doi" href="https://doi.org/10.1109/JBHI.2022.3199206" target="_blank" rel="noopener">DOI</a></div>
-          </div>
-        </li>
-        <li>
-          <span class="yr">2026</span>
-          <div>
-            <h3>EpiTwin: Spatiotemporal Graph Transformers for Epileptic sEEG Signal Reconstruction</h3>
-            <p class="authors">Jingbo Yang, Yunfeng Zhao, Chao Qiu, <b class="me">Yulin Sun</b>, Xiuyun Liu, Xiaofei Wang</p>
-            <div class="venue-line"><span class="venue blue">ICML 2026 · CCF-A</span><span class="jt" data-en="Co-authored" data-zh="合作论文">Co-authored</span></div>
-          </div>
-        </li>
-      </ul>
-      <details class="more-pubs">
-        <summary data-en="Other co-authored journal papers (6)" data-zh="其他合作期刊论文（6 篇）">Other co-authored journal papers (6)</summary>
-        <ol>
-          <li>X. Liu, W. Wang, …, <b class="me">Y. Sun</b>, …, D. Ming. Recent applications of EEG-based brain-computer-interface in the medical field. <i>Military Medical Research</i>, 2025, 12(1): 14.</li>
-          <li>Z. Wang, X. Song, L. Chen, J. Nan, <b class="me">Y. Sun</b>, M. Pang, K. Zhang, X. Liu, D. Ming. Research progress of epileptic seizure prediction methods based on EEG. <i>Cognitive Neurodynamics</i>, 2024.</li>
-          <li>X. Si, Z. Yang, X. Zhang, <b class="me">Y. Sun</b>, W. Jin, L. Wang, S. Yin, D. Ming. Patient-independent seizure detection based on long-term iEEG and a novel lightweight CNN. <i>Journal of Neural Engineering</i>, 2023, 20(1): 016037.</li>
-          <li>Y. Zhou, X. Si, Y.-P. Chao, Y. Chen, C.-P. Lin, S. Li, X. Zhang, <b class="me">Y. Sun</b>, D. Ming, Q. Li. Automated classification of mild cognitive impairment by machine learning with hippocampus-related white matter network. <i>Frontiers in Aging Neuroscience</i>, 2022, 14.</li>
-          <li>X. Si, X. Zhang, Y. Zhou, Y. Chao, S.-N. Lim, <b class="me">Y. Sun</b>, S. Yin, W. Jin, X. Zhao, Q. Li, D. Ming. White matter structural connectivity as a biomarker for detecting juvenile myoclonic epilepsy by transferred deep convolutional neural networks with varying transfer rates. <i>Journal of Neural Engineering</i>, 2021, 18(5).</li>
-          <li>X. Si, S. Han, K. Zhang, L. Zhang, <b class="me">Y. Sun</b>, J. Yu, D. Ming. The temporal dynamics of EEG microstate reveals the neuromodulation effect of acupuncture with Deqi. <i>Frontiers in Neuroscience</i>, 2021, 15.</li>
-        </ol>
-      </details>
-    </section>
+          <p class="meta" data-en="<b>My role:</b> project lead. I set the requirements and the architecture, made the key calls (the board, a local LLM, the target patients), and verified each layer; the implementation used an AI coding-agent workflow." data-zh="<b>本人角色：</b>项目负责人。确定需求与架构，做出关键决策（开发板选型、大模型本地部署、目标患者），并逐层验收；实现环节借助 AI 编程代理完成。"><b>My role:</b> project lead. I set the requirements and the architecture, made the key calls (the board, a local LLM, the target patients), and verified each layer; the implementation used an AI coding-agent workflow.</p>
+          <span class="ai-tag" data-en="Screenshots of the demo interface. Per-word scores come from the demo replay, not from a formal evaluation. The decoder runs on the CPU until the FPGA build is finished." data-zh="演示界面截图。逐词分数来自演示回放，不是正式评估结果；FPGA 部署完成前，解码暂在 CPU 上运行。">Screenshots of the demo interface. Per-word scores come from the demo replay, not from a formal evaluation. The decoder runs on the CPU until the FPGA build is finished.</span>
+        </div>
+      </article>
 
-    <section id="ip">
-      <div class="sec-head"><h2 data-en="Patents &amp; Software Copyrights" data-zh="专利与软著">Patents &amp; Software Copyrights</h2></div>
+      <h3 class="sub-h"><span class="bar"></span><span data-en="Built to Run in Real Time" data-zh="为实时运行而设计">Built to Run in Real Time</span></h3>
+      <div class="rt-grid">
+        <div class="rt"><span class="rt-tag" data-en="Wearable · Beijing 2026" data-zh="可穿戴 · 北京 2026">Wearable · Beijing 2026</span><h4 data-en="Real-time sleep staging" data-zh="实时睡眠分期">Real-time sleep staging</h4><p data-en="A strictly causal gated mixture of eight experts on a 5-channel wearable. In live validation each 30-second epoch was answered in 0.18 s on average, with no timeouts." data-zh="基于 5 通道可穿戴设备的严格因果 8 专家门控模型。实时验证中每 30 秒一段平均 0.18 秒返回结果，零超时。">A strictly causal gated mixture of eight experts on a 5-channel wearable. In live validation each 30-second epoch was answered in 0.18 s on average, with no timeouts.</p></div>
+        <div class="rt"><span class="rt-tag" data-en="No GPU · Beijing 2026" data-zh="无需 GPU · 北京 2026">No GPU · Beijing 2026</span><h4 data-en="Brainprint identification on CPU" data-zh="纯 CPU 脑纹识别">Brainprint identification on CPU</h4><p data-en="Identifies people from EEG across sessions and devices, enrolls new users and rejects impostors, all on a CPU." data-zh="跨时段、跨设备的脑电身份识别，支持新用户注册与陌生人拒识，全部在 CPU 上运行。">Identifies people from EEG across sessions and devices, enrolls new users and rejects impostors, all on a CPU.</p></div>
+        <div class="rt"><span class="rt-tag" data-en="Compact · npj Digit. Med." data-zh="小模型 · npj Digit. Med.">Compact · npj Digit. Med.</span><h4 data-en="Small enough for the bedside" data-zh="小到能装进床旁设备">Small enough for the bedside</h4><p data-en="VIPEEGNet classifies ICU EEG into six classes and ranks 2nd of 2,767 algorithms with 0.7% of the winner’s parameters." data-zh="VIPEEGNet 将重症监护脑电分为 6 类，在 2,767 个算法中排名第 2，参数量仅为第 1 名的 0.7%。">VIPEEGNet classifies ICU EEG into six classes and ranks 2nd of 2,767 algorithms with 0.7% of the winner’s parameters.</p></div>
+        <div class="rt"><span class="rt-tag" data-en="Live contests · WRC 2022–2026" data-zh="现场赛 · WRC 2022—2026">Live contests · WRC 2022–2026</span><h4 data-en="Online BCI systems" data-zh="在线脑机接口系统">Online BCI systems</h4><p data-en="Live emotion recognition on unseen subjects; real-time detection of forged EEG while generating attacks online; a full motor-imagery decoding system cued by electrical stimulation." data-zh="在新被试上实时识别情绪；实时判别伪造脑电，同时在线生成攻击数据；以电刺激为提示的完整运动想象解码系统。">Live emotion recognition on unseen subjects; real-time detection of forged EEG while generating attacks online; a full motor-imagery decoding system cued by electrical stimulation.</p></div>
+        <div class="rt"><span class="rt-tag" data-en="Clinical · since 2019" data-zh="临床 · 2019 年至今">Clinical · since 2019</span><h4 data-en="Bedside sEEG acquisition" data-zh="床旁 sEEG 采集">Bedside sEEG acquisition</h4><p data-en="Emotion and speech paradigms for more than 30 sEEG-monitored patients, recorded on a Natus clinical system with synchronized event marking." data-zh="为 30 余例 sEEG 监测患者开展情绪与言语范式采集，使用 Natus 临床系统并同步事件打标。">Emotion and speech paradigms for more than 30 sEEG-monitored patients, recorded on a Natus clinical system with synchronized event marking.</p></div>
+        <div class="rt"><span class="rt-tag" data-en="Multi-device · migraine cohort" data-zh="多设备 · 偏头痛队列">Multi-device · migraine cohort</span><h4 data-en="Synchronized acquisition platform" data-zh="多设备同步采集平台">Synchronized acquisition platform</h4><p data-en="Wireless EEG with soft comb electrodes, eye tracking, and visual and auditory stimulation in one synchronized setup; more than 40 subjects recorded so far." data-zh="无线脑电（软梳状电极）、眼动与视听刺激同步于一套平台；目前已采集 40 余例。">Wireless EEG with soft comb electrodes, eye tracking, and visual and auditory stimulation in one synchronized setup; more than 40 subjects recorded so far.</p></div>
+      </div>
+
+      <h3 class="sub-h"><span class="bar"></span><span data-en="Patents &amp; Software Copyrights" data-zh="专利与软著">Patents &amp; Software Copyrights</span></h3>
       <div class="ip-grid">
         <article class="card">
           <div class="thumb" style="aspect-ratio:3/4"><img src="assets/img/patent-unet.jpg" alt="Invention patent certificate" loading="lazy" style="object-position:top"></div>
@@ -523,8 +605,9 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
     </section>
 
     <section id="competitions">
-      <div class="sec-head"><h2 data-en="Competitions" data-zh="竞赛获奖">Competitions</h2><span class="zh" data-en="Every entry: solo, or team leader listed first" data-zh="全部为单人参赛，或任队长且排名第一">Every entry: solo, or team leader listed first</span></div>
-      <p class="sub-note" data-en="12 prizes in brain-computer interface competitions from 2022 to 2026, 10 of them first prize or higher, plus three Kaggle silver medals. I entered every competition on this page either on my own or as the team leader listed first among the members. In 2026 I took first place in four tracks across the two national BCI conferences in Beijing and Shanghai." data-zh="2022—2026 年在脑机接口类竞赛中获奖 12 项，其中一等奖及以上 10 项；另获 Kaggle 银牌 3 枚。本页所列比赛全部为本人单人参赛，或由本人担任队长、在队员中排名第一。2026 年在北京、上海两大脑机接口大会上共获 4 个赛道第一。">12 prizes in brain-computer interface competitions from 2022 to 2026, 10 of them first prize or higher, plus three Kaggle silver medals. I entered every competition on this page either on my own or as the team leader listed first among the members. In 2026 I took first place in four tracks across the two national BCI conferences in Beijing and Shanghai.</p>
+      <div class="sec-head"><h2 data-en="Competitions" data-zh="竞赛获奖">Competitions</h2><span class="zh" data-en="Blind tests · every entry solo or as team leader" data-zh="盲测检验 · 全部单人参赛或任队长">Blind tests · every entry solo or as team leader</span></div>
+      <p class="sub-note" data-en="Competitions are blind tests: the organizers hold the data, the devices and the answers. From 2022 to 2026 I won 12 prizes in brain-computer interface competitions, 10 of them first prize or higher, plus three Kaggle silver medals. I entered every competition on this page either on my own or as the team leader listed first among the members. In 2026 I took first place in four tracks across the two national BCI conferences in Beijing and Shanghai." data-zh="竞赛就是盲测：数据、设备和标准答案都在主办方手里。2022—2026 年在脑机接口类竞赛中获奖 12 项，其中一等奖及以上 10 项；另获 Kaggle 银牌 3 枚。本页所列比赛全部为本人单人参赛，或由本人担任队长、在队员中排名第一。2026 年在北京、上海两大脑机接口大会上共获 4 个赛道第一。">Competitions are blind tests: the organizers hold the data, the devices and the answers. From 2022 to 2026 I won 12 prizes in brain-computer interface competitions, 10 of them first prize or higher, plus three Kaggle silver medals. I entered every competition on this page either on my own or as the team leader listed first among the members. In 2026 I took first place in four tracks across the two national BCI conferences in Beijing and Shanghai.</p>
+      <div class="sig"><span class="sig-l" data-en="Signals decoded:" data-zh="解码过的信号：">Signals decoded:</span><span class="fact" data-en="Scalp EEG (incl. ICU)" data-zh="头皮脑电（含重症监护）">Scalp EEG (incl. ICU)</span><span class="fact" data-en="Wearable EEG" data-zh="可穿戴脑电">Wearable EEG</span><span class="fact" data-en="Human epidural ECoG" data-zh="人硬膜外脑电">Human epidural ECoG</span><span class="fact" data-en="Animal ECoG" data-zh="动物皮层脑电">Animal ECoG</span><span class="fact" data-en="Stereo-EEG" data-zh="立体定向脑电">Stereo-EEG</span><span class="fact" data-en="Neuropixels spikes" data-zh="Neuropixels 单神经元放电">Neuropixels spikes</span><span class="fact" data-en="Wearable motion sensor" data-zh="可穿戴运动传感器">Wearable motion sensor</span></div>
       <div class="legend">
         <span class="role-b" data-en="Team leader · 1st member" data-zh="队长 · 第一队员">Team leader · 1st member</span>
         <span class="role-b solo" data-en="Solo" data-zh="单人参赛">Solo</span>
@@ -650,6 +733,75 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
       </div>
     </section>
 
+    <section id="grants">
+      <div class="sec-head"><h2 data-en="Grants &amp; Leadership" data-zh="项目、人才计划与带队">Grants &amp; Leadership</h2></div>
+      <ul class="news">
+        <li><time>2026.12 —</time><span data-en="<b>Project lead</b> — edge speech-BCI prototype (sEEG decoding for an FPGA, with a local LLM and speech synthesis): requirements, architecture, key design decisions and verification of each layer. See Systems." data-zh="<b>项目负责人</b>——边缘端言语脑机接口原型（面向 FPGA 的 sEEG 解码 + 本地大模型 + 语音合成）：负责需求、架构、关键决策与逐层验收。详见“系统与工程”。"><b>Project lead</b> — edge speech-BCI prototype (sEEG decoding for an FPGA, with a local LLM and speech synthesis): requirements, architecture, key design decisions and verification of each layer. See Systems.</span></li>
+        <li><time>2025.12</time><span data-en="<b>Principal Investigator</b> — Youth Student Basic Research Project (Ph.D.), National Natural Science Foundation of China (NSFC), No. 825B2056, 2026–2027. National-level, ¥300,000. Topic: digital-twin brain modeling combined with sEEG to simulate interventions before surgery and optimize treatment of drug-resistant epilepsy." data-zh="<b>主持</b>——国家自然科学基金青年学生基础研究项目（博士研究生），批准号 825B2056，2026—2027，国家级，资助 30 万元。方向：以数字孪生脑结合 sEEG 在术前模拟干预，优化难治性癫痫治疗策略。"><b>Principal Investigator</b> — Youth Student Basic Research Project (Ph.D.), National Natural Science Foundation of China (NSFC), No. 825B2056, 2026–2027. National-level, ¥300,000. Topic: digital-twin brain modeling combined with sEEG to simulate interventions before surgery and optimize treatment of drug-resistant epilepsy.</span></li>
+        <li><time>2025.12</time><span data-en="<b>Recipient</b> — Young Elite Scientists Sponsorship Program, Ph.D. track, China Association for Science and Technology (CAST). National-level talent program." data-zh="<b>入选</b>——中国科协青年人才托举工程博士生专项计划，国家级人才计划。"><b>Recipient</b> — Young Elite Scientists Sponsorship Program, Ph.D. track, China Association for Science and Technology (CAST). National-level talent program.</span></li>
+        <li><time>2023.10</time><span data-en="<b>Funded Ph.D. student</b> — Postgraduate Top-Notch Innovation Reward Program, Tianjin University (project led by Prof. Xiuyun Liu: multimodal data-driven mechanisms of epileptic networks). I am responsible for epileptic brain-network modeling." data-zh="<b>资助博士生</b>——天津大学研究生文理拔尖创新奖励计划（项目负责人刘秀云教授：多模态数据驱动的癫痫网络结构与功能动态机制研究），本人负责癫痫脑网络建模。"><b>Funded Ph.D. student</b> — Postgraduate Top-Notch Innovation Reward Program, Tianjin University (project led by Prof. Xiuyun Liu: multimodal data-driven mechanisms of epileptic networks). I am responsible for epileptic brain-network modeling.</span></li>
+        <li><time>2022 —</time><span data-en="<b>Team leader</b> — led every team I competed with, including Tianjin University’s TJU_Baseline; presented the solutions at the 2026 Beijing finals." data-zh="<b>队长</b>——所有团队参赛均任队长，含天津大学 TJU_Baseline 队；担任 2026 北京决赛方案汇报人。"><b>Team leader</b> — led every team I competed with, including Tianjin University’s TJU_Baseline; presented the solutions at the 2026 Beijing finals.</span></li>
+        <li><time>2021—</time><span data-en="<b>Key participant</b> — four national and provincial projects: National Key R&amp;D Program of China (2021YFF1200600); Tianjin Major Science and Technology Project (24ZXZSSS00510); two NSFC General Projects (62376191, 82472098)." data-zh="<b>骨干参与</b>——国家及省部级课题 4 项：国家重点研发计划（2021YFF1200600）；天津市科技重大专项（24ZXZSSS00510）；国家自然科学基金面上项目 2 项（62376191、82472098）。"><b>Key participant</b> — four national and provincial projects: National Key R&amp;D Program of China (2021YFF1200600); Tianjin Major Science and Technology Project (24ZXZSSS00510); two NSFC General Projects (62376191, 82472098).</span></li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <div class="sec-head"><h2 data-en="Publications" data-zh="论文发表">Publications</h2></div>
+      <ul class="pub">
+        <li>
+          <span class="yr">2025</span>
+          <div>
+            <h3 data-en="An Automated Classifier of Harmful Brain Activities for Clinical Usage Based on a Vision-Inspired Pre-trained Framework" data-zh="基于视觉启发预训练框架的临床级有害脑活动自动分类器">An Automated Classifier of Harmful Brain Activities for Clinical Usage Based on a Vision-Inspired Pre-trained Framework</h3>
+            <p class="authors"><b class="me">Yulin Sun</b>, Xiaopeng Si, Runnan He, Xiao Hu, Peter Smielewski, Wenlong Wang, Xiaoguang Tong, Wei Yue, Meijun Pang, Kuo Zhang, Xizi Song, <b>Dong Ming</b>, <b>Xiuyun Liu</b></p>
+            <div class="venue-line"><span class="venue">npj Digital Medicine</span><span class="cite">8: 768</span><span class="jt">CAS Q1 Top · IF 18.1 (5-yr 19.7)</span><a class="doi" href="https://doi.org/10.1038/s41746-025-02154-4" target="_blank" rel="noopener">DOI</a></div>
+          </div>
+        </li>
+        <li>
+          <span class="yr">2025</span>
+          <div>
+            <h3 data-en="Deep Learning-Based Classification and Segmentation of Interictal Epileptiform Discharges Using Multichannel Electroencephalography" data-zh="基于深度学习的多通道脑电发作间期痫样放电分类与分割">Deep Learning-Based Classification and Segmentation of Interictal Epileptiform Discharges Using Multichannel Electroencephalography</h3>
+            <p class="authors"><b class="me">Yulin Sun</b>, Min Guan, Xun Chen, Fengling Feng, Runnan He, Lian Huang, Xiaoguang Tong, Huan Zhou, <b>Xiuyun Liu</b>, <b>Dong Ming</b></p>
+            <div class="venue-line"><span class="venue">Epilepsia</span><span class="cite">66(9): 3398–3410</span><span class="jt">CAS Q1 Top · IF 5.6 (5-yr 6.6)</span><a class="doi" href="https://doi.org/10.1111/epi.18463" target="_blank" rel="noopener">DOI</a></div>
+          </div>
+        </li>
+        <li>
+          <span class="yr">2025</span>
+          <div>
+            <h3 data-en="Multi-Task Transformer Network for Subject-Independent iEEG Seizure Detection" data-zh="面向跨被试颅内脑电发作检测的多任务 Transformer 网络">Multi-Task Transformer Network for Subject-Independent iEEG Seizure Detection</h3>
+            <p class="authors"><b class="me">Yulin Sun</b>, Longlong Cheng, Xiaopeng Si, Runnan He, Tania Pereira, Meijun Pang, Kuo Zhang, Xin Song, <b>Dong Ming</b>, <b>Xiuyun Liu</b></p>
+            <div class="venue-line"><span class="venue">Expert Systems with Applications</span><span class="cite">268: 126282</span><span class="jt">CAS Q1 Top · IF 9.4 (5-yr 9.0)</span><a class="doi" href="https://doi.org/10.1016/j.eswa.2024.126282" target="_blank" rel="noopener">DOI</a></div>
+          </div>
+        </li>
+        <li>
+          <span class="yr">2022</span>
+          <div>
+            <h3 data-en="Continuous Seizure Detection Based on Transformer and Long-Term iEEG" data-zh="基于 Transformer 与长程颅内脑电的连续癫痫发作检测">Continuous Seizure Detection Based on Transformer and Long-Term iEEG</h3>
+            <p class="authors"><b class="me">Yulin Sun</b>, Weipeng Jin, Xiaopeng Si, Xingjian Zhang, Jiale Cao, Le Wang, Shaoya Yin, <b>Dong Ming</b></p>
+            <div class="venue-line"><span class="venue">IEEE Journal of Biomedical and Health Informatics</span><span class="cite">26(11): 5418–5427</span><span class="jt" data-en="CAS Q1 subfield · Top · IF 7.7 (5-yr 8.0)" data-zh="中科院小类一区 Top · IF 7.7（5 年 8.0）">CAS Q1 subfield · Top · IF 7.7 (5-yr 8.0)</span><a class="doi" href="https://doi.org/10.1109/JBHI.2022.3199206" target="_blank" rel="noopener">DOI</a></div>
+          </div>
+        </li>
+        <li>
+          <span class="yr">2026</span>
+          <div>
+            <h3>EpiTwin: Spatiotemporal Graph Transformers for Epileptic sEEG Signal Reconstruction</h3>
+            <p class="authors">Jingbo Yang, Yunfeng Zhao, Chao Qiu, <b class="me">Yulin Sun</b>, Xiuyun Liu, Xiaofei Wang</p>
+            <div class="venue-line"><span class="venue blue">ICML 2026 · CCF-A</span><span class="jt" data-en="Co-authored" data-zh="合作论文">Co-authored</span></div>
+          </div>
+        </li>
+      </ul>
+      <details class="more-pubs">
+        <summary data-en="Other co-authored journal papers (6)" data-zh="其他合作期刊论文（6 篇）">Other co-authored journal papers (6)</summary>
+        <ol>
+          <li>X. Liu, W. Wang, …, <b class="me">Y. Sun</b>, …, D. Ming. Recent applications of EEG-based brain-computer-interface in the medical field. <i>Military Medical Research</i>, 2025, 12(1): 14.</li>
+          <li>Z. Wang, X. Song, L. Chen, J. Nan, <b class="me">Y. Sun</b>, M. Pang, K. Zhang, X. Liu, D. Ming. Research progress of epileptic seizure prediction methods based on EEG. <i>Cognitive Neurodynamics</i>, 2024.</li>
+          <li>X. Si, Z. Yang, X. Zhang, <b class="me">Y. Sun</b>, W. Jin, L. Wang, S. Yin, D. Ming. Patient-independent seizure detection based on long-term iEEG and a novel lightweight CNN. <i>Journal of Neural Engineering</i>, 2023, 20(1): 016037.</li>
+          <li>Y. Zhou, X. Si, Y.-P. Chao, Y. Chen, C.-P. Lin, S. Li, X. Zhang, <b class="me">Y. Sun</b>, D. Ming, Q. Li. Automated classification of mild cognitive impairment by machine learning with hippocampus-related white matter network. <i>Frontiers in Aging Neuroscience</i>, 2022, 14.</li>
+          <li>X. Si, X. Zhang, Y. Zhou, Y. Chao, S.-N. Lim, <b class="me">Y. Sun</b>, S. Yin, W. Jin, X. Zhao, Q. Li, D. Ming. White matter structural connectivity as a biomarker for detecting juvenile myoclonic epilepsy by transferred deep convolutional neural networks with varying transfer rates. <i>Journal of Neural Engineering</i>, 2021, 18(5).</li>
+          <li>X. Si, S. Han, K. Zhang, L. Zhang, <b class="me">Y. Sun</b>, J. Yu, D. Ming. The temporal dynamics of EEG microstate reveals the neuromodulation effect of acupuncture with Deqi. <i>Frontiers in Neuroscience</i>, 2021, 15.</li>
+        </ol>
+      </details>
+    </section>
+
     <section id="honors">
       <div class="sec-head"><h2 data-en="Honors" data-zh="荣誉奖励">Honors</h2></div>
       <ul class="news">
@@ -664,6 +816,15 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
         <figure class="cert"><div class="imgwrap"><img src="assets/img/honor-1.jpg" alt="Chuxin Scholarship certificate" loading="lazy"></div><figcaption data-en="<b>2024–2025</b>“Chuxin” Scholarship" data-zh="<b>2024—2025 学年</b>“初心奖学金”"><b>2024–2025</b>“Chuxin” Scholarship</figcaption></figure>
         <figure class="cert"><div class="imgwrap"><img src="assets/img/honor-2.jpg" alt="Merit Student certificate" loading="lazy"></div><figcaption data-en="<b>2017–2018</b>Merit Student, Tianjin University" data-zh="<b>2017—2018 学年</b>天津大学三好学生"><b>2017–2018</b>Merit Student, Tianjin University</figcaption></figure>
       </div>
+    </section>
+
+    <section id="education">
+      <div class="sec-head"><h2 data-en="Education" data-zh="教育经历">Education</h2><span class="zh" data-en="Tianjin University throughout" data-zh="天津大学贯通培养">Tianjin University throughout</span></div>
+      <ul class="news">
+        <li><time>2023.09 —</time><span data-en="<b>Ph.D. candidate (Engineering), Biomedical Engineering</b> — School of Precision Instruments and Opto-Electronics Engineering &amp; Medical School, Tianjin University." data-zh="<b>生物医学工程 工学博士在读</b>——天津大学精密仪器与光电子工程学院 · 医学院。"><b>Ph.D. candidate (Engineering), Biomedical Engineering</b> — School of Precision Instruments and Opto-Electronics Engineering &amp; Medical School, Tianjin University.</span></li>
+        <li><time>2020.09 — 2023.06</time><span data-en="<b>M.Med., Biomedical Engineering</b> — Institute of Medical Engineering and Translational Medicine, Tianjin University." data-zh="<b>生物医学工程 医学硕士</b>——天津大学医学工程与转化医学研究院。"><b>M.Med., Biomedical Engineering</b> — Institute of Medical Engineering and Translational Medicine, Tianjin University.</span></li>
+        <li><time>2016.09 — 2020.06</time><span data-en="<b>B.Eng., Biomedical Engineering</b> — School of Precision Instruments and Opto-Electronics Engineering, Tianjin University." data-zh="<b>生物医学工程 工学学士</b>——天津大学精密仪器与光电子工程学院。"><b>B.Eng., Biomedical Engineering</b> — School of Precision Instruments and Opto-Electronics Engineering, Tianjin University.</span></li>
+      </ul>
     </section>
   </main>
 </div>
