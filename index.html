@@ -259,6 +259,19 @@ details.more-news .news{margin-top:4px}
 details.more-certs{margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
 details.more-certs summary{cursor:pointer;font-size:.9rem;color:var(--navy);font-weight:600;margin-bottom:12px}
 
+/* v4: grant + talent program emphasis */
+.key-badges{margin-top:12px;display:flex;flex-direction:column;gap:6px}
+.key-badges .kb{display:flex;align-items:center;gap:8px;font-size:.84rem;color:var(--ink);background:oklch(0.955 0.03 75);border:1px solid oklch(0.86 0.06 70);border-radius:8px;padding:6px 10px;line-height:1.35}
+.key-badges .kb::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.key-badges .kb b{color:var(--accent-ink);font-weight:700}
+.stat.key{background:oklch(0.955 0.03 75);border-color:oklch(0.86 0.06 70)}
+.key-grants{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px}
+.kg{background:var(--card);border:1px solid oklch(0.86 0.06 70);border-radius:var(--radius);padding:16px 20px 18px;display:flex;flex-direction:column;gap:6px;box-shadow:inset 0 3px 0 var(--accent)}
+.kg .kg-k{font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent-ink)}
+.kg h3{font-size:1.08rem;color:var(--navy)}
+.kg .kg-meta{font-size:.82rem;font-weight:600;color:var(--ink)}
+.kg p{font-size:.86rem;color:var(--ink-2);line-height:1.6}
+
 /* footer */
 footer{border-top:1px solid var(--line);margin-top:8px}
 .foot-in{max-width:1160px;margin:0 auto;padding:26px 24px 40px;font-size:.82rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:8px 24px}
@@ -278,6 +291,7 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
   .links{margin-top:8px}
   .sidebar .service{grid-column:1/-1;margin-top:4px}
   .sidebar .cv-btn{grid-column:1/-1;justify-self:start;margin-top:4px}
+  .key-badges{margin-top:8px}
   .cards,.comp,.comp.three,.ip-grid{grid-template-columns:1fr}
   .tracks li{grid-template-columns:1fr}
   .tracks .tagcol{flex-direction:row;flex-wrap:wrap}
@@ -285,7 +299,7 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
   .card-w{grid-template-columns:1fr}
   .card-w .thumb{min-height:200px}
   .news li{grid-template-columns:72px 1fr}
-  .pillars,.rt-grid,.status,.net,.agenda{grid-template-columns:1fr}
+  .pillars,.rt-grid,.status,.net,.agenda,.key-grants{grid-template-columns:1fr}
   .citem{grid-template-columns:96px minmax(0,1fr);gap:12px}
   .feature .shots{grid-template-columns:1fr}
   .flow{flex-direction:column}
@@ -311,11 +325,11 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
     <a class="brand" href="#top">Yulin Sun · 孙宇林</a>
     <nav class="nav-links" aria-label="Sections">
       <a href="#about" data-en="About" data-zh="关于">About</a>
+      <a href="#grants" data-en="Grants" data-zh="项目与人才">Grants</a>
       <a href="#research" data-en="Research" data-zh="研究">Research</a>
       <a href="#systems" data-en="Systems" data-zh="系统与工程">Systems</a>
       <a href="#agenda" data-en="Next" data-zh="下一步">Next</a>
       <a href="#competitions" data-en="Competitions" data-zh="竞赛">Competitions</a>
-      <a href="#grants" data-en="Leadership" data-zh="项目与带队">Leadership</a>
       <a href="#publications" data-en="Publications" data-zh="论文">Publications</a>
       <a href="#honors" data-en="Honors" data-zh="荣誉">Honors</a>
       <a href="cv.html" data-en="CV" data-zh="简历">CV</a>
@@ -332,6 +346,10 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
       <h1>Yulin Sun</h1>
       <div class="zh-name">孙宇林</div>
       <p class="role" data-en="<strong>Ph.D. Candidate (Engineering)</strong>, Biomedical Engineering<br>SPIOE &amp; Medical School, Tianjin University<br>Advisor: Prof. Xiuyun Liu" data-zh="<strong>工学博士在读</strong>，生物医学工程<br>天津大学 精密仪器与光电子工程学院 · 医学院<br>导师：刘秀云 教授"><strong>Ph.D. Candidate (Engineering)</strong>, Biomedical Engineering<br>SPIOE &amp; Medical School, Tianjin University<br>Advisor: Prof. Xiuyun Liu</p>
+      <div class="key-badges">
+        <span class="kb" data-en="<b>NSFC</b> Principal Investigator" data-zh="<b>国家自然科学基金</b> 项目负责人"><b>NSFC</b> Principal Investigator</span>
+        <span class="kb" data-en="<b>CAST</b> Young Elite Scientist (Ph.D.)" data-zh="<b>中国科协</b> 青年人才托举工程"><b>CAST</b> Young Elite Scientist (Ph.D.)</span>
+      </div>
       <div class="focus"><span data-en="Neural decoding" data-zh="神经解码">Neural decoding</span><span data-en="Epilepsy AI" data-zh="癫痫 AI">Epilepsy AI</span><span data-en="Edge BCI systems" data-zh="边缘脑机接口系统">Edge BCI systems</span></div>
       <div class="links">
         <a href="mailto:syuri@tju.edu.cn"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>syuri@tju.edu.cn</a>
@@ -349,20 +367,20 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
     <section id="about">
       <div class="sec-head"><h2 data-en="About" data-zh="关于我">About</h2></div>
       <p class="thesis" data-en="From brain signals to working systems: I find the clinical question, collect the data, build the decoder, and make it run on the device." data-zh="从脑信号到可用的系统：找准临床问题，采集数据，研发解码算法，再让它在设备上跑起来。">From brain signals to working systems: I find the clinical question, collect the data, build the decoder, and make it run on the device.</p>
-      <p class="lede" data-en="I am a Ph.D. candidate in Biomedical Engineering at Tianjin University, advised by Prof. Xiuyun Liu in Prof. Dong Ming’s team. I work on neural decoding for the clinic, with epilepsy as the main line: models that detect seizures and epileptiform discharges in scalp and intracranial EEG, patient-specific epileptic networks built as digital-twin brains (an NSFC project I lead as PI), and, in work now under way, speech decoding from sEEG on edge hardware. I test my algorithms where someone else holds the answers: since 2022 I have won 10 first prizes or higher in BCI competitions, each entered solo or as team leader, on signals from scalp EEG to single-neuron spikes. In the 2025–2026 academic year I was named Person of the Year of the School of Medicine’s “Beiyang Medical Star” honors." data-zh="我是天津大学生物医学工程专业工学博士在读，导师为刘秀云教授，所在团队为明东教授团队。我做面向临床的神经解码，以癫痫为主线：研发在头皮与颅内脑电中检测癫痫发作和痫样放电的模型；以数字孪生脑刻画每位患者的致痫网络（我主持的国家自然科学基金项目）；正在推进的新工作，是在边缘硬件上从 sEEG 解码言语。我习惯把算法放到“答案在别人手里”的盲测中检验：2022 年以来在脑机接口竞赛中获一等奖及以上 10 项，均为单人参赛或任队长，信号覆盖从头皮脑电到单神经元放电。2025—2026 学年获评医学院“北洋医星”年度人物。">I am a Ph.D. candidate in Biomedical Engineering at Tianjin University, advised by Prof. Xiuyun Liu in Prof. Dong Ming’s team. I work on neural decoding for the clinic, with epilepsy as the main line: models that detect seizures and epileptiform discharges in scalp and intracranial EEG, patient-specific epileptic networks built as digital-twin brains (an NSFC project I lead as PI), and, in work now under way, speech decoding from sEEG on edge hardware. I test my algorithms where someone else holds the answers: since 2022 I have won 10 first prizes or higher in BCI competitions, each entered solo or as team leader, on signals from scalp EEG to single-neuron spikes. In the 2025–2026 academic year I was named Person of the Year of the School of Medicine’s “Beiyang Medical Star” honors.</p>
+      <p class="lede" data-en="I am a Ph.D. candidate in Biomedical Engineering at Tianjin University, advised by Prof. Xiuyun Liu in Prof. Dong Ming’s team. I lead a National Natural Science Foundation of China (NSFC) project as Principal Investigator and was selected for the China Association for Science and Technology (CAST) Young Elite Scientists Sponsorship Program (Ph.D. track). I work on neural decoding for the clinic, with epilepsy as the main line: models that detect seizures and epileptiform discharges in scalp and intracranial EEG, patient-specific epileptic networks built as digital-twin brains (the topic of my NSFC project), and, in work now under way, speech decoding from sEEG on edge hardware. I test my algorithms where someone else holds the answers: since 2022 I have won 10 first prizes or higher in BCI competitions, each entered solo or as team leader, on signals from scalp EEG to single-neuron spikes. In the 2025–2026 academic year I was named Person of the Year of the School of Medicine’s “Beiyang Medical Star” honors." data-zh="我是天津大学生物医学工程专业工学博士在读，导师为刘秀云教授，所在团队为明东教授团队。我主持国家自然科学基金青年学生基础研究项目，并入选中国科协青年人才托举工程博士生专项计划。我做面向临床的神经解码，以癫痫为主线：研发在头皮与颅内脑电中检测癫痫发作和痫样放电的模型；以数字孪生脑刻画每位患者的致痫网络（即我主持的国自然项目方向）；正在推进的新工作，是在边缘硬件上从 sEEG 解码言语。我习惯把算法放到“答案在别人手里”的盲测中检验：2022 年以来在脑机接口竞赛中获一等奖及以上 10 项，均为单人参赛或任队长，信号覆盖从头皮脑电到单神经元放电。2025—2026 学年获评医学院“北洋医星”年度人物。">I am a Ph.D. candidate in Biomedical Engineering at Tianjin University, advised by Prof. Xiuyun Liu in Prof. Dong Ming’s team. I lead a National Natural Science Foundation of China (NSFC) project as Principal Investigator and was selected for the China Association for Science and Technology (CAST) Young Elite Scientists Sponsorship Program (Ph.D. track). I work on neural decoding for the clinic, with epilepsy as the main line: models that detect seizures and epileptiform discharges in scalp and intracranial EEG, patient-specific epileptic networks built as digital-twin brains (the topic of my NSFC project), and, in work now under way, speech decoding from sEEG on edge hardware. I test my algorithms where someone else holds the answers: since 2022 I have won 10 first prizes or higher in BCI competitions, each entered solo or as team leader, on signals from scalp EEG to single-neuron spikes. In the 2025–2026 academic year I was named Person of the Year of the School of Medicine’s “Beiyang Medical Star” honors.</p>
       <div class="stats">
+        <div class="stat key"><b>NSFC</b><span data-en="Principal Investigator · national grant, ¥300,000 (2026–2027)" data-zh="国家自然科学基金项目负责人 · 国家级，30 万元（2026—2027）">Principal Investigator · national grant, ¥300,000 (2026–2027)</span></div>
+        <div class="stat key"><b>CAST</b><span data-en="Young Elite Scientists Sponsorship Program (Ph.D.) · national talent program" data-zh="中国科协青年人才托举工程（博士生专项）· 国家级人才计划">Young Elite Scientists Sponsorship Program (Ph.D.) · national talent program</span></div>
         <div class="stat"><b>4</b><span data-en="First-author papers in CAS Q1 / Top journals" data-zh="中科院一区/Top 期刊一作论文">First-author papers in CAS Q1 / Top journals</span></div>
-        <div class="stat"><b>NSFC</b><span data-en="Principal Investigator of a national grant; CAST Young Elite Scientists (Ph.D.)" data-zh="主持国家自然科学基金项目；入选中国科协青年人才托举工程">Principal Investigator of a national grant; CAST Young Elite Scientists (Ph.D.)</span></div>
         <div class="stat"><b>10</b><span data-en="First prizes or higher in BCI competitions, all solo or as team leader" data-zh="脑机接口竞赛一等奖及以上，均为单人或任队长">First prizes or higher in BCI competitions, all solo or as team leader</span></div>
-        <div class="stat"><b>3</b><span data-en="Kaggle silver medals, solo (top 1–4% worldwide)" data-zh="Kaggle 银牌，单人参赛（全球前 1–4%）">Kaggle silver medals, solo (top 1–4% worldwide)</span></div>
       </div>
       <div class="pillars">
         <div class="pillar">
           <span class="p-k" data-en="Research" data-zh="学术研究">Research</span>
           <h3 data-en="Clinical epilepsy AI, published and funded" data-zh="癫痫临床 AI：论文与基金">Clinical epilepsy AI, published and funded</h3>
           <ul>
+            <li data-en="PI of an NSFC project (patient-specific digital-twin brains from sEEG); selected for CAST’s Young Elite Scientists program (Ph.D.)" data-zh="主持国自然项目（基于 sEEG 的患者个体化数字孪生脑）；入选中国科协青年人才托举工程">PI of an NSFC project (patient-specific digital-twin brains from sEEG); selected for CAST’s Young Elite Scientists program (Ph.D.)</li>
             <li data-en="First author in npj Digital Medicine (IF 18.1), Epilepsia, ESWA and IEEE JBHI; co-author at ICML 2026" data-zh="npj Digital Medicine（IF 18.1）、Epilepsia、ESWA、IEEE JBHI 第一作者；ICML 2026 合作作者">First author in npj Digital Medicine (IF 18.1), Epilepsia, ESWA and IEEE JBHI; co-author at ICML 2026</li>
-            <li data-en="PI of an NSFC project: patient-specific digital-twin brains built from sEEG, to simulate interventions before surgery" data-zh="主持国自然项目：基于 sEEG 构建患者个体化数字孪生脑，在术前模拟干预">PI of an NSFC project: patient-specific digital-twin brains built from sEEG, to simulate interventions before surgery</li>
             <li data-en="Clinical network of five hospitals in Tianjin and Guangzhou, two neurology and three neurosurgery departments" data-zh="天津、广州两地 5 家合作医院：神经内科 2 家、神经外科 3 家">Clinical network of five hospitals in Tianjin and Guangzhou, two neurology and three neurosurgery departments</li>
             <li data-en="Reviewer for ICLR 2027 and four journals in the field" data-zh="ICLR 2027 及本领域 4 家期刊审稿人">Reviewer for ICLR 2027 and four journals in the field</li>
           </ul>
@@ -389,6 +407,30 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
           <a class="p-more" href="#systems" data-en="Systems →" data-zh="查看系统 →">Systems →</a>
         </div>
       </div>
+    </section>
+
+    <section id="grants">
+      <div class="sec-head"><h2 data-en="Grants, Talent Programs &amp; Leadership" data-zh="科研项目、人才计划与带队">Grants, Talent Programs &amp; Leadership</h2></div>
+      <div class="key-grants">
+        <article class="kg">
+          <span class="kg-k" data-en="National grant · Principal Investigator · 2025" data-zh="国家级项目 · 项目负责人 · 2025">National grant · Principal Investigator · 2025</span>
+          <h3 data-en="NSFC Youth Student Basic Research Project (Ph.D.)" data-zh="国家自然科学基金青年学生基础研究项目（博士研究生）">NSFC Youth Student Basic Research Project (Ph.D.)</h3>
+          <p class="kg-meta" data-en="No. 825B2056 · 2026–2027 · ¥300,000" data-zh="批准号 825B2056 · 2026—2027 · 资助 30 万元">No. 825B2056 · 2026–2027 · ¥300,000</p>
+          <p data-en="Multimodal fusion and virtual intervention on the epileptogenic network: digital-twin brains built from sEEG to simulate interventions before surgery and optimize treatment of drug-resistant epilepsy." data-zh="基于多模态融合与致痫网络虚拟干预的难治性癫痫治疗策略优化：以 sEEG 构建数字孪生脑，在术前模拟干预。">Multimodal fusion and virtual intervention on the epileptogenic network: digital-twin brains built from sEEG to simulate interventions before surgery and optimize treatment of drug-resistant epilepsy.</p>
+        </article>
+        <article class="kg">
+          <span class="kg-k" data-en="National talent program · 2025" data-zh="国家级人才计划 · 2025">National talent program · 2025</span>
+          <h3 data-en="CAST Young Elite Scientists Sponsorship Program (Ph.D. track)" data-zh="中国科协青年人才托举工程博士生专项计划">CAST Young Elite Scientists Sponsorship Program (Ph.D. track)</h3>
+          <p class="kg-meta" data-en="China Association for Science and Technology" data-zh="中国科学技术协会">China Association for Science and Technology</p>
+          <p data-en="National sponsorship for outstanding doctoral students, through the Chinese Society of Biomedical Engineering." data-zh="面向全国优秀博士生的国家级人才托举计划，托举单位为中国生物医学工程学会。">National sponsorship for outstanding doctoral students, through the Chinese Society of Biomedical Engineering.</p>
+        </article>
+      </div>
+      <ul class="news">
+        <li><time>2026.12 —</time><span data-en="<b>Project lead</b> — edge speech-BCI prototype (sEEG decoding for an FPGA, with a local LLM and speech synthesis): requirements, architecture, key design decisions and verification of each layer. See Systems." data-zh="<b>项目负责人</b>——边缘端言语脑机接口原型（面向 FPGA 的 sEEG 解码 + 本地大模型 + 语音合成）：负责需求、架构、关键决策与逐层验收。详见“系统与工程”。"><b>Project lead</b> — edge speech-BCI prototype (sEEG decoding for an FPGA, with a local LLM and speech synthesis): requirements, architecture, key design decisions and verification of each layer. See Systems.</span></li>
+        <li><time>2023.10</time><span data-en="<b>Funded Ph.D. student</b> — Postgraduate Top-Notch Innovation Reward Program, Tianjin University (project led by Prof. Xiuyun Liu: multimodal data-driven mechanisms of epileptic networks). I am responsible for epileptic brain-network modeling." data-zh="<b>资助博士生</b>——天津大学研究生文理拔尖创新奖励计划（项目负责人刘秀云教授：多模态数据驱动的癫痫网络结构与功能动态机制研究），本人负责癫痫脑网络建模。"><b>Funded Ph.D. student</b> — Postgraduate Top-Notch Innovation Reward Program, Tianjin University (project led by Prof. Xiuyun Liu: multimodal data-driven mechanisms of epileptic networks). I am responsible for epileptic brain-network modeling.</span></li>
+        <li><time>2022 —</time><span data-en="<b>Team leader</b> — led every team I competed with, including Tianjin University’s TJU_Baseline; presented the solutions at the 2026 Beijing finals." data-zh="<b>队长</b>——所有团队参赛均任队长，含天津大学 TJU_Baseline 队；担任 2026 北京决赛方案汇报人。"><b>Team leader</b> — led every team I competed with, including Tianjin University’s TJU_Baseline; presented the solutions at the 2026 Beijing finals.</span></li>
+        <li><time>2021—</time><span data-en="<b>Key participant</b> — four national and provincial projects: National Key R&amp;D Program of China (2021YFF1200600); Tianjin Major Science and Technology Project (24ZXZSSS00510); two NSFC General Projects (62376191, 82472098)." data-zh="<b>骨干参与</b>——国家及省部级课题 4 项：国家重点研发计划（2021YFF1200600）；天津市科技重大专项（24ZXZSSS00510）；国家自然科学基金面上项目 2 项（62376191、82472098）。"><b>Key participant</b> — four national and provincial projects: National Key R&amp;D Program of China (2021YFF1200600); Tianjin Major Science and Technology Project (24ZXZSSS00510); two NSFC General Projects (62376191, 82472098).</span></li>
+      </ul>
     </section>
 
     <section id="news">
@@ -509,7 +551,7 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
           <div class="body">
             <span class="venue blue" data-en="sEEG Paradigm · Ongoing" data-zh="sEEG 范式研究 · 在研">sEEG Paradigm · Ongoing</span>
             <h3 data-en="Emotion &amp; Speech Paradigms in sEEG-Monitored Patients" data-zh="sEEG 监测患者的情绪与言语分析范式">Emotion &amp; Speech Paradigms in sEEG-Monitored Patients</h3>
-            <p data-en="A long-running effort (2019–present, since my master’s years): more than 30 sEEG-monitored patients enrolled in emotion and speech paradigms, recorded on a Natus clinical EEG system with synchronized event marking; analysis spans high-gamma activity and ERPs across implanted brain regions." data-zh="自 2019 年（硕士阶段）持续至今：累计 30 余例 sEEG 监测患者完成情绪与言语范式采集，使用临床主流的 Natus 脑电系统，配合同步事件打标；分析覆盖植入脑区的高频 gamma 与 ERP。">A long-running effort (2019–present, since my master’s years): more than 30 sEEG-monitored patients enrolled in emotion and speech paradigms, recorded on a Natus clinical EEG system with synchronized event marking; analysis spans high-gamma activity and ERPs across implanted brain regions.</p>
+            <p data-en="A long-running effort (2019–present, since my final undergraduate year): more than 30 sEEG-monitored patients enrolled in emotion and speech paradigms, recorded on a Natus clinical EEG system with synchronized event marking; analysis spans high-gamma activity and ERPs across implanted brain regions." data-zh="自 2019 年（本科大四）持续至今：累计 30 余例 sEEG 监测患者完成情绪与言语范式采集，使用临床主流的 Natus 脑电系统，配合同步事件打标；分析覆盖植入脑区的高频 gamma 与 ERP。">A long-running effort (2019–present, since my final undergraduate year): more than 30 sEEG-monitored patients enrolled in emotion and speech paradigms, recorded on a Natus clinical EEG system with synchronized event marking; analysis spans high-gamma activity and ERPs across implanted brain regions.</p>
             <div class="facts">
               <span class="fact" data-en="2019–present" data-zh="2019 年至今">2019–present</span>
               <span class="fact" data-en="30+ sEEG patients" data-zh="30 余例 sEEG 患者">30+ sEEG patients</span>
@@ -785,17 +827,6 @@ dialog#lb .lb-cap{position:fixed;left:0;right:0;bottom:14px;text-align:center;co
       </details>
     </section>
 
-    <section id="grants">
-      <div class="sec-head"><h2 data-en="Grants &amp; Leadership" data-zh="项目、人才计划与带队">Grants &amp; Leadership</h2></div>
-      <ul class="news">
-        <li><time>2026.12 —</time><span data-en="<b>Project lead</b> — edge speech-BCI prototype (sEEG decoding for an FPGA, with a local LLM and speech synthesis): requirements, architecture, key design decisions and verification of each layer. See Systems." data-zh="<b>项目负责人</b>——边缘端言语脑机接口原型（面向 FPGA 的 sEEG 解码 + 本地大模型 + 语音合成）：负责需求、架构、关键决策与逐层验收。详见“系统与工程”。"><b>Project lead</b> — edge speech-BCI prototype (sEEG decoding for an FPGA, with a local LLM and speech synthesis): requirements, architecture, key design decisions and verification of each layer. See Systems.</span></li>
-        <li><time>2025.12</time><span data-en="<b>Principal Investigator</b> — Youth Student Basic Research Project (Ph.D.), National Natural Science Foundation of China (NSFC), No. 825B2056, 2026–2027. National-level, ¥300,000. Topic: digital-twin brain modeling combined with sEEG to simulate interventions before surgery and optimize treatment of drug-resistant epilepsy." data-zh="<b>主持</b>——国家自然科学基金青年学生基础研究项目（博士研究生），批准号 825B2056，2026—2027，国家级，资助 30 万元。方向：以数字孪生脑结合 sEEG 在术前模拟干预，优化难治性癫痫治疗策略。"><b>Principal Investigator</b> — Youth Student Basic Research Project (Ph.D.), National Natural Science Foundation of China (NSFC), No. 825B2056, 2026–2027. National-level, ¥300,000. Topic: digital-twin brain modeling combined with sEEG to simulate interventions before surgery and optimize treatment of drug-resistant epilepsy.</span></li>
-        <li><time>2025.12</time><span data-en="<b>Recipient</b> — Young Elite Scientists Sponsorship Program, Ph.D. track, China Association for Science and Technology (CAST). National-level talent program." data-zh="<b>入选</b>——中国科协青年人才托举工程博士生专项计划，国家级人才计划。"><b>Recipient</b> — Young Elite Scientists Sponsorship Program, Ph.D. track, China Association for Science and Technology (CAST). National-level talent program.</span></li>
-        <li><time>2023.10</time><span data-en="<b>Funded Ph.D. student</b> — Postgraduate Top-Notch Innovation Reward Program, Tianjin University (project led by Prof. Xiuyun Liu: multimodal data-driven mechanisms of epileptic networks). I am responsible for epileptic brain-network modeling." data-zh="<b>资助博士生</b>——天津大学研究生文理拔尖创新奖励计划（项目负责人刘秀云教授：多模态数据驱动的癫痫网络结构与功能动态机制研究），本人负责癫痫脑网络建模。"><b>Funded Ph.D. student</b> — Postgraduate Top-Notch Innovation Reward Program, Tianjin University (project led by Prof. Xiuyun Liu: multimodal data-driven mechanisms of epileptic networks). I am responsible for epileptic brain-network modeling.</span></li>
-        <li><time>2022 —</time><span data-en="<b>Team leader</b> — led every team I competed with, including Tianjin University’s TJU_Baseline; presented the solutions at the 2026 Beijing finals." data-zh="<b>队长</b>——所有团队参赛均任队长，含天津大学 TJU_Baseline 队；担任 2026 北京决赛方案汇报人。"><b>Team leader</b> — led every team I competed with, including Tianjin University’s TJU_Baseline; presented the solutions at the 2026 Beijing finals.</span></li>
-        <li><time>2021—</time><span data-en="<b>Key participant</b> — four national and provincial projects: National Key R&amp;D Program of China (2021YFF1200600); Tianjin Major Science and Technology Project (24ZXZSSS00510); two NSFC General Projects (62376191, 82472098)." data-zh="<b>骨干参与</b>——国家及省部级课题 4 项：国家重点研发计划（2021YFF1200600）；天津市科技重大专项（24ZXZSSS00510）；国家自然科学基金面上项目 2 项（62376191、82472098）。"><b>Key participant</b> — four national and provincial projects: National Key R&amp;D Program of China (2021YFF1200600); Tianjin Major Science and Technology Project (24ZXZSSS00510); two NSFC General Projects (62376191, 82472098).</span></li>
-      </ul>
-    </section>
 
     <section id="publications">
       <div class="sec-head"><h2 data-en="Publications" data-zh="论文发表">Publications</h2></div>
